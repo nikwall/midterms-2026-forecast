@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T20:54+00:00",
+ "updated": "2026-11-30T22:11+00:00",
  "frozen": "2026-11-02T21:02+00:00",
  "views": {
   "all|leaders": {
@@ -444,8 +444,8 @@
      "division": "New England",
      "region": "Northeast",
      "n": 2,
-     "miss": 1.3,
-     "se": 1.3
+     "miss": 1.0,
+     "se": 1.1
     }
    ],
    "mean_miss": 4.5,
@@ -549,7 +549,7 @@
      "won": 1,
      "status": "called",
      "margin": 3.31,
-     "lead_votes": 8625,
+     "lead_votes": 8627,
      "reporting": 99,
      "top": [
       {
@@ -641,8 +641,8 @@
      "won": 1,
      "status": "called",
      "margin": 0.92,
-     "lead_votes": 3525,
-     "reporting": 99,
+     "lead_votes": 3526,
+     "reporting": 100,
      "top": [
       {
        "name": "Eileen Laubacher",
@@ -1556,7 +1556,7 @@
      "won": 1,
      "status": "called",
      "margin": 3.31,
-     "lead_votes": 8625,
+     "lead_votes": 8627,
      "reporting": 99,
      "top": [
       {
@@ -1625,8 +1625,8 @@
      "won": 1,
      "status": "called",
      "margin": 0.92,
-     "lead_votes": 3525,
-     "reporting": 99,
+     "lead_votes": 3526,
+     "reporting": 100,
      "top": [
       {
        "name": "Eileen Laubacher",
@@ -2341,17 +2341,10 @@
      "se": null
     },
     {
-     "division": "New England",
-     "region": "Northeast",
-     "n": 1,
-     "miss": 2.6,
-     "se": null
-    },
-    {
      "division": "East North Central",
      "region": "Midwest",
      "n": 2,
-     "miss": 2.5,
+     "miss": 2.6,
      "se": 0.2
     },
     {
@@ -2360,6 +2353,13 @@
      "n": 4,
      "miss": 2.4,
      "se": 1.9
+    },
+    {
+     "division": "New England",
+     "region": "Northeast",
+     "n": 1,
+     "miss": 2.1,
+     "se": null
     }
    ],
    "mean_miss": 3.6,
@@ -2486,7 +2486,7 @@
      "won": 0,
      "status": "called",
      "margin": -5.69,
-     "lead_votes": 43662,
+     "lead_votes": 43660,
      "reporting": 99,
      "top": [
       {
@@ -2554,20 +2554,20 @@
      "p": 0.835,
      "won": 1,
      "status": "called",
-     "margin": 6.2,
-     "lead_votes": 44037,
-     "reporting": 97,
+     "margin": 5.71,
+     "lead_votes": 41033,
+     "reporting": 100,
      "top": [
       {
        "name": "Troy Jackson",
        "party": "D",
-       "pct": 53.1,
+       "pct": 52.8,
        "incumbent": false
       },
       {
        "name": "Susan Collins",
        "party": "R",
-       "pct": 46.9,
+       "pct": 47.1,
        "incumbent": true
       }
      ]
@@ -2577,20 +2577,20 @@
      "p": 0.881,
      "won": 1,
      "status": "called",
-     "margin": 7.08,
-     "lead_votes": 339784,
-     "reporting": 99,
+     "margin": 7.12,
+     "lead_votes": 341464,
+     "reporting": 100,
      "top": [
       {
        "name": "Abdul El-Sayed",
        "party": "D",
-       "pct": 52.5,
+       "pct": 52.6,
        "incumbent": false
       },
       {
        "name": "Mike Rogers",
        "party": "R",
-       "pct": 45.5,
+       "pct": 45.4,
        "incumbent": false
       }
      ]
@@ -3367,11 +3367,11 @@
      "division": "New England",
      "region": "Northeast",
      "n": 2,
-     "miss": 1.3,
-     "se": 1.3
+     "miss": 1.0,
+     "se": 1.1
     }
    ],
-   "mean_miss": 4.6,
+   "mean_miss": 4.5,
    "n_miss": 87,
    "surprises": [
     {
@@ -3472,7 +3472,7 @@
      "won": 1,
      "status": "called",
      "margin": 3.31,
-     "lead_votes": 8625,
+     "lead_votes": 8627,
      "reporting": 99,
      "top": [
       {
@@ -3564,8 +3564,8 @@
      "won": 1,
      "status": "called",
      "margin": 0.92,
-     "lead_votes": 3525,
-     "reporting": 99,
+     "lead_votes": 3526,
+     "reporting": 100,
      "top": [
       {
        "name": "Eileen Laubacher",
@@ -4478,7 +4478,7 @@
      "won": 1,
      "status": "called",
      "margin": 3.31,
-     "lead_votes": 8625,
+     "lead_votes": 8627,
      "reporting": 99,
      "top": [
       {
@@ -4547,8 +4547,8 @@
      "won": 1,
      "status": "called",
      "margin": 0.92,
-     "lead_votes": 3525,
-     "reporting": 99,
+     "lead_votes": 3526,
+     "reporting": 100,
      "top": [
       {
        "name": "Eileen Laubacher",
@@ -5263,17 +5263,10 @@
      "se": null
     },
     {
-     "division": "New England",
-     "region": "Northeast",
-     "n": 1,
-     "miss": 2.6,
-     "se": null
-    },
-    {
      "division": "East North Central",
      "region": "Midwest",
      "n": 2,
-     "miss": 2.5,
+     "miss": 2.6,
      "se": 0.2
     },
     {
@@ -5282,6 +5275,13 @@
      "n": 4,
      "miss": 2.4,
      "se": 1.9
+    },
+    {
+     "division": "New England",
+     "region": "Northeast",
+     "n": 1,
+     "miss": 2.1,
+     "se": null
     }
    ],
    "mean_miss": 3.6,
@@ -5408,7 +5408,7 @@
      "won": 0,
      "status": "called",
      "margin": -5.69,
-     "lead_votes": 43662,
+     "lead_votes": 43660,
      "reporting": 99,
      "top": [
       {
@@ -5476,20 +5476,20 @@
      "p": 0.835,
      "won": 1,
      "status": "called",
-     "margin": 6.2,
-     "lead_votes": 44037,
-     "reporting": 97,
+     "margin": 5.71,
+     "lead_votes": 41033,
+     "reporting": 100,
      "top": [
       {
        "name": "Troy Jackson",
        "party": "D",
-       "pct": 53.1,
+       "pct": 52.8,
        "incumbent": false
       },
       {
        "name": "Susan Collins",
        "party": "R",
-       "pct": 46.9,
+       "pct": 47.1,
        "incumbent": true
       }
      ]
@@ -5499,20 +5499,20 @@
      "p": 0.881,
      "won": 1,
      "status": "called",
-     "margin": 7.08,
-     "lead_votes": 339784,
-     "reporting": 99,
+     "margin": 7.12,
+     "lead_votes": 341464,
+     "reporting": 100,
      "top": [
       {
        "name": "Abdul El-Sayed",
        "party": "D",
-       "pct": 52.5,
+       "pct": 52.6,
        "incumbent": false
       },
       {
        "name": "Mike Rogers",
        "party": "R",
-       "pct": 45.5,
+       "pct": 45.4,
        "incumbent": false
       }
      ]
@@ -6155,9 +6155,9 @@
  },
  "environment": 8.23,
  "national": {
-  "dem": 66966021,
-  "rep": 50230444,
-  "total": 118922132,
+  "dem": 66969252,
+  "rep": 50230642,
+  "total": 118922359,
   "share_counted": 99,
   "margin": 14.1
  },
