@@ -30,9 +30,9 @@
   "not_called": 0
  },
  "national": {
-  "dem": 66969252,
-  "rep": 50230642,
-  "total": 118922359,
+  "dem": 66972881,
+  "rep": 50233152,
+  "total": 118928336,
   "share_counted": 99,
   "margin": 14.1
  },
@@ -648,7 +648,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 17.96,
-   "lead_votes": 52141,
+   "lead_votes": 52142,
    "reporting": 99,
    "top": [
     {
@@ -675,20 +675,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 33.52,
-   "lead_votes": 107902,
+   "margin": 33.21,
+   "lead_votes": 107506,
    "reporting": 99,
    "top": [
     {
      "name": "Jared Huffman",
      "party": "D",
-     "pct": 66.8,
+     "pct": 66.6,
      "incumbent": true
     },
     {
      "name": "Robin Littau",
      "party": "R",
-     "pct": 33.2,
+     "pct": 33.4,
      "incumbent": false
     }
    ]
@@ -704,7 +704,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 17.62,
-   "lead_votes": 54471,
+   "lead_votes": 54472,
    "reporting": 99,
    "top": [
     {
@@ -732,7 +732,7 @@
    "leader": null,
    "leader_name": null,
    "margin": null,
-   "lead_votes": 13051,
+   "lead_votes": 13055,
    "reporting": 99,
    "top": [
     {
@@ -759,8 +759,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -11.15,
-   "lead_votes": 33066,
+   "margin": -11.14,
+   "lead_votes": 33115,
    "reporting": 99,
    "top": [
     {
@@ -788,7 +788,7 @@
    "leader": null,
    "leader_name": null,
    "margin": null,
-   "lead_votes": 49505,
+   "lead_votes": 49497,
    "reporting": 99,
    "top": [
     {
@@ -816,7 +816,7 @@
    "leader": null,
    "leader_name": null,
    "margin": null,
-   "lead_votes": 10975,
+   "lead_votes": 10973,
    "reporting": 99,
    "top": [
     {
@@ -871,8 +871,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 34.57,
-   "lead_votes": 74709,
+   "margin": 34.58,
+   "lead_votes": 74717,
    "reporting": 99,
    "top": [
     {
@@ -900,7 +900,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 39.64,
-   "lead_votes": 124857,
+   "lead_votes": 124864,
    "reporting": 99,
    "top": [
     {
@@ -983,20 +983,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 25.7,
-   "lead_votes": 45037,
+   "margin": 25.72,
+   "lead_votes": 45117,
    "reporting": 99,
    "top": [
     {
      "name": "Adam Gray",
      "party": "D",
-     "pct": 62.8,
+     "pct": 62.9,
      "incumbent": true
     },
     {
      "name": "Kevin Lincoln",
      "party": "R",
-     "pct": 37.2,
+     "pct": 37.1,
      "incumbent": false
     }
    ]
@@ -1040,7 +1040,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 59.91,
-   "lead_votes": 147732,
+   "lead_votes": 147753,
    "reporting": 99,
    "top": [
     {
@@ -1068,7 +1068,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 55.98,
-   "lead_votes": 157805,
+   "lead_votes": 157813,
    "reporting": 99,
    "top": [
     {
@@ -1124,7 +1124,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 46.21,
-   "lead_votes": 92497,
+   "lead_votes": 92529,
    "reporting": 99,
    "top": [
     {
@@ -1152,7 +1152,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 44.14,
-   "lead_votes": 137970,
+   "lead_votes": 138036,
    "reporting": 99,
    "top": [
     {
@@ -1179,8 +1179,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -22.04,
-   "lead_votes": 55769,
+   "margin": -22.02,
+   "lead_votes": 55779,
    "reporting": 99,
    "top": [
     {
@@ -1207,20 +1207,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 30.06,
-   "lead_votes": 50797,
+   "margin": 30.25,
+   "lead_votes": 51652,
    "reporting": 99,
    "top": [
     {
      "name": "Jim Costa",
      "party": "D",
-     "pct": 65.0,
+     "pct": 65.1,
      "incumbent": true
     },
     {
      "name": "Kyle Kirkland",
      "party": "R",
-     "pct": 35.0,
+     "pct": 34.9,
      "incumbent": false
     }
    ]
@@ -1235,8 +1235,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 36.38,
-   "lead_votes": 55318,
+   "margin": 36.41,
+   "lead_votes": 55505,
    "reporting": 99,
    "top": [
     {
@@ -1264,7 +1264,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -1.34,
-   "lead_votes": 2907,
+   "lead_votes": 2911,
    "reporting": 99,
    "top": [
     {
@@ -1291,8 +1291,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 32.86,
-   "lead_votes": 97537,
+   "margin": 32.87,
+   "lead_votes": 97593,
    "reporting": 99,
    "top": [
     {
@@ -1319,20 +1319,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 32.29,
-   "lead_votes": 72162,
+   "margin": 32.3,
+   "lead_votes": 72195,
    "reporting": 99,
    "top": [
     {
      "name": "Raul Ruiz",
      "party": "D",
-     "pct": 66.1,
+     "pct": 66.2,
      "incumbent": true
     },
     {
      "name": "Joe Males",
      "party": "R",
-     "pct": 33.9,
+     "pct": 33.8,
      "incumbent": false
     }
    ]
@@ -1600,7 +1600,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 33.82,
-   "lead_votes": 71861,
+   "lead_votes": 71862,
    "reporting": 99,
    "top": [
     {
@@ -1711,8 +1711,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 38.99,
-   "lead_votes": 77582,
+   "margin": 39.0,
+   "lead_votes": 77589,
    "reporting": 99,
    "top": [
     {
@@ -1740,7 +1740,7 @@
    "leader": null,
    "leader_name": null,
    "margin": null,
-   "lead_votes": 12420,
+   "lead_votes": 12419,
    "reporting": 99,
    "top": [
     {
@@ -1964,7 +1964,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 19.79,
-   "lead_votes": 55771,
+   "lead_votes": 55797,
    "reporting": 99,
    "top": [
     {
@@ -1992,7 +1992,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 19.18,
-   "lead_votes": 62205,
+   "lead_votes": 62225,
    "reporting": 99,
    "top": [
     {
@@ -2019,8 +2019,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 27.58,
-   "lead_votes": 85803,
+   "margin": 27.59,
+   "lead_votes": 85832,
    "reporting": 99,
    "top": [
     {
@@ -2047,8 +2047,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 32.53,
-   "lead_votes": 94898,
+   "margin": 32.54,
+   "lead_votes": 94962,
    "reporting": 99,
    "top": [
     {
@@ -2075,8 +2075,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 43.71,
-   "lead_votes": 96897,
+   "margin": 43.72,
+   "lead_votes": 96962,
    "reporting": 99,
    "top": [
     {
@@ -6494,8 +6494,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 3.87,
-   "lead_votes": 10349,
+   "margin": 3.84,
+   "lead_votes": 10278,
    "reporting": 99,
    "top": [
     {
@@ -6522,9 +6522,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -25.83,
-   "lead_votes": 56978,
-   "reporting": 98,
+   "margin": -25.84,
+   "lead_votes": 56993,
+   "reporting": 99,
    "top": [
     {
      "name": "Troy Downing",
@@ -11731,7 +11731,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -4.61,
-   "lead_votes": 15308,
+   "lead_votes": 15296,
    "reporting": 99,
    "top": [
     {
@@ -12704,8 +12704,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -10.43,
-   "lead_votes": 50998,
+   "margin": -10.45,
+   "lead_votes": 51119,
    "reporting": 99,
    "top": [
     {
@@ -13181,5 +13181,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-11-30T22:11+00:00"
+ "updated": "2026-12-01T15:10+00:00"
 }
