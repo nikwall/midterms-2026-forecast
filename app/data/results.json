@@ -30,8 +30,8 @@
   "not_called": 0
  },
  "national": {
-  "dem": 66972881,
-  "rep": 50233152,
+  "dem": 66972666,
+  "rep": 50233660,
   "total": 118928336,
   "share_counted": 99,
   "margin": 14.1
@@ -4365,9 +4365,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 26.05,
+   "margin": 26.04,
    "lead_votes": 58802,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Frank Mrvan",
@@ -9912,7 +9912,7 @@
    "leader_name": null,
    "margin": -17.37,
    "lead_votes": 41059,
-   "reporting": 98,
+   "reporting": 99,
    "top": [
     {
      "name": "Chuck Fleischmann",
@@ -11620,7 +11620,7 @@
    "leader_name": null,
    "margin": 35.33,
    "lead_votes": 104563,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Suzan DelBene",
@@ -11648,7 +11648,7 @@
    "leader_name": null,
    "margin": 33.44,
    "lead_votes": 116807,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Rick Larsen",
@@ -11676,7 +11676,7 @@
    "leader_name": null,
    "margin": 8.3,
    "lead_votes": 29473,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Marie Gluesenkamp Perez",
@@ -11704,7 +11704,7 @@
    "leader_name": null,
    "margin": -7.26,
    "lead_votes": 17813,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Amanda McKinney",
@@ -11732,7 +11732,7 @@
    "leader_name": null,
    "margin": -4.61,
    "lead_votes": 15296,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Michael Baumgartner",
@@ -11760,7 +11760,7 @@
    "leader_name": null,
    "margin": 25.14,
    "lead_votes": 90638,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Emily Randall",
@@ -11788,7 +11788,7 @@
    "leader_name": null,
    "margin": 75.61,
    "lead_votes": 283346,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Pramila Jayapal",
@@ -11816,7 +11816,7 @@
    "leader_name": null,
    "margin": 14.56,
    "lead_votes": 49775,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Kim Schrier",
@@ -11844,7 +11844,7 @@
    "leader_name": null,
    "margin": 52.2,
    "lead_votes": 132398,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Adam Smith",
@@ -11872,7 +11872,7 @@
    "leader_name": null,
    "margin": 28.66,
    "lead_votes": 79951,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Marilyn Strickland",
@@ -11899,13 +11899,13 @@
    "leader": null,
    "leader_name": null,
    "margin": 3.91,
-   "lead_votes": 11954,
-   "reporting": 99,
+   "lead_votes": 11963,
+   "reporting": 100,
    "top": [
     {
      "name": "Mitchell Berman",
      "party": "D",
-     "pct": 52.0,
+     "pct": 51.9,
      "incumbent": false
     },
     {
@@ -11927,14 +11927,20 @@
    "leader": null,
    "leader_name": null,
    "margin": null,
-   "lead_votes": null,
-   "reporting": 99,
+   "lead_votes": 309458,
+   "reporting": 0,
    "top": [
     {
      "name": "Mark Pocan",
      "party": "D",
-     "pct": 100.0,
+     "pct": 97.6,
      "incumbent": true
+    },
+    {
+     "name": "Total Write-ins",
+     "party": "O",
+     "pct": 2.4,
+     "incumbent": false
     }
    ]
   },
@@ -11948,9 +11954,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 6.64,
-   "lead_votes": 21884,
-   "reporting": 99,
+   "margin": 6.62,
+   "lead_votes": 21869,
+   "reporting": 100,
    "top": [
     {
      "name": "Rebecca Cooke",
@@ -11976,14 +11982,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 62.51,
-   "lead_votes": 165597,
-   "reporting": 99,
+   "margin": 62.43,
+   "lead_votes": 165607,
+   "reporting": 100,
    "top": [
     {
      "name": "Gwen Moore",
      "party": "D",
-     "pct": 80.0,
+     "pct": 79.9,
      "incumbent": true
     },
     {
@@ -12004,9 +12010,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -18.09,
-   "lead_votes": 67715,
-   "reporting": 99,
+   "margin": -18.08,
+   "lead_votes": 67711,
+   "reporting": 100,
    "top": [
     {
      "name": "Scott Fitzgerald",
@@ -12017,7 +12023,7 @@
     {
      "name": "Andrew Beck",
      "party": "D",
-     "pct": 41.0,
+     "pct": 40.9,
      "incumbent": false
     }
    ]
@@ -12032,9 +12038,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -9.44,
-   "lead_votes": 30792,
-   "reporting": 99,
+   "margin": -9.45,
+   "lead_votes": 30833,
+   "reporting": 100,
    "top": [
     {
      "name": "Glenn Grothman",
@@ -12060,14 +12066,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -12.84,
-   "lead_votes": 43650,
-   "reporting": 99,
+   "margin": -12.68,
+   "lead_votes": 43201,
+   "reporting": 100,
    "top": [
     {
      "name": "Michael Alfonso",
      "party": "R",
-     "pct": 56.4,
+     "pct": 56.3,
      "incumbent": false
     },
     {
@@ -12088,20 +12094,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -7.84,
-   "lead_votes": 25787,
-   "reporting": 99,
+   "margin": -8.22,
+   "lead_votes": 26957,
+   "reporting": 100,
    "top": [
     {
      "name": "Tony Wied",
      "party": "R",
-     "pct": 53.9,
+     "pct": 54.1,
      "incumbent": true
     },
     {
      "name": "Rick Crosson",
      "party": "D",
-     "pct": 46.1,
+     "pct": 45.9,
      "incumbent": false
     }
    ]
@@ -13181,5 +13187,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-01T15:10+00:00"
+ "updated": "2026-12-02T14:58+00:00"
 }
