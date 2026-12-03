@@ -30,9 +30,9 @@
   "not_called": 0
  },
  "national": {
-  "dem": 66972666,
-  "rep": 50233660,
-  "total": 118928336,
+  "dem": 66980694,
+  "rep": 50236078,
+  "total": 118930810,
   "share_counted": 99,
   "margin": 14.1
  },
@@ -565,7 +565,7 @@
    "leader_name": null,
    "margin": 43.94,
    "lead_votes": 90465,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Adelita Grijalva",
@@ -2327,9 +2327,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 36.32,
-   "lead_votes": 92012,
-   "reporting": 99,
+   "margin": 36.31,
+   "lead_votes": 92016,
+   "reporting": 100,
    "top": [
     {
      "name": "Luke Bronin",
@@ -2355,9 +2355,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 24.7,
+   "margin": 24.69,
    "lead_votes": 71632,
-   "reporting": 98,
+   "reporting": 100,
    "top": [
     {
      "name": "Joe Courtney",
@@ -2368,7 +2368,7 @@
     {
      "name": "George Austin",
      "party": "R",
-     "pct": 37.7,
+     "pct": 37.6,
      "incumbent": false
     }
    ]
@@ -2383,20 +2383,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 25.71,
+   "margin": 25.64,
    "lead_votes": 63376,
-   "reporting": 98,
+   "reporting": 100,
    "top": [
     {
      "name": "Rosa DeLauro",
      "party": "D",
-     "pct": 61.4,
+     "pct": 61.2,
      "incumbent": true
     },
     {
      "name": "Christopher Lancia",
      "party": "R",
-     "pct": 35.7,
+     "pct": 35.6,
      "incumbent": false
     }
    ]
@@ -2411,9 +2411,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 33.08,
-   "lead_votes": 79426,
-   "reporting": 98,
+   "margin": 33.06,
+   "lead_votes": 79360,
+   "reporting": 99,
    "top": [
     {
      "name": "Jim Himes",
@@ -2440,8 +2440,8 @@
    "leader": null,
    "leader_name": null,
    "margin": 15.69,
-   "lead_votes": 39695,
-   "reporting": 99,
+   "lead_votes": 39700,
+   "reporting": 100,
    "top": [
     {
      "name": "Jahana Hayes",
@@ -2452,7 +2452,7 @@
     {
      "name": "Chris Shea",
      "party": "R",
-     "pct": 42.2,
+     "pct": 42.1,
      "incumbent": false
     }
    ]
@@ -7530,20 +7530,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 21.52,
-   "lead_votes": 51220,
+   "margin": 21.72,
+   "lead_votes": 52011,
    "reporting": 99,
    "top": [
     {
      "name": "Dina Titus",
      "party": "D",
-     "pct": 59.2,
+     "pct": 59.3,
      "incumbent": true
     },
     {
      "name": "Carrie Buck",
      "party": "R",
-     "pct": 37.7,
+     "pct": 37.6,
      "incumbent": false
     }
    ]
@@ -7558,20 +7558,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 5.86,
-   "lead_votes": 18863,
-   "reporting": 98,
+   "margin": 6.29,
+   "lead_votes": 20437,
+   "reporting": 99,
    "top": [
     {
      "name": "Teresa Benitez-Thompson",
      "party": "D",
-     "pct": 50.2,
+     "pct": 50.4,
      "incumbent": false
     },
     {
      "name": "David Flippo",
      "party": "R",
-     "pct": 44.3,
+     "pct": 44.1,
      "incumbent": false
     }
    ]
@@ -7586,8 +7586,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 21.49,
-   "lead_votes": 58221,
+   "margin": 21.61,
+   "lead_votes": 58891,
    "reporting": 99,
    "top": [
     {
@@ -7599,7 +7599,7 @@
     {
      "name": "Marty O'Donnell",
      "party": "R",
-     "pct": 38.1,
+     "pct": 38.0,
      "incumbent": false
     }
    ]
@@ -7614,20 +7614,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 22.67,
-   "lead_votes": 57184,
+   "margin": 22.86,
+   "lead_votes": 57995,
    "reporting": 99,
    "top": [
     {
      "name": "Steven Horsford",
      "party": "D",
-     "pct": 60.4,
+     "pct": 60.5,
      "incumbent": true
     },
     {
      "name": "Cody Whipple",
      "party": "R",
-     "pct": 37.7,
+     "pct": 37.6,
      "incumbent": false
     }
    ]
@@ -8594,20 +8594,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 5.8,
-   "lead_votes": 17746,
-   "reporting": 99,
+   "margin": 6.31,
+   "lead_votes": 19458,
+   "reporting": 97,
    "top": [
     {
      "name": "Marcy Kaptur",
      "party": "D",
-     "pct": 52.9,
+     "pct": 53.2,
      "incumbent": true
     },
     {
      "name": "Derek Merrin",
      "party": "R",
-     "pct": 47.1,
+     "pct": 46.8,
      "incumbent": false
     }
    ]
@@ -9854,8 +9854,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -37.94,
-   "lead_votes": 79435,
+   "margin": -37.93,
+   "lead_votes": 79447,
    "reporting": 99,
    "top": [
     {
@@ -9883,7 +9883,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -16.57,
-   "lead_votes": 41581,
+   "lead_votes": 41591,
    "reporting": 99,
    "top": [
     {
@@ -9910,8 +9910,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -17.37,
-   "lead_votes": 41059,
+   "margin": -17.36,
+   "lead_votes": 41061,
    "reporting": 99,
    "top": [
     {
@@ -9939,8 +9939,8 @@
    "leader": null,
    "leader_name": null,
    "margin": 0.18,
-   "lead_votes": 361,
-   "reporting": 99,
+   "lead_votes": 359,
+   "reporting": 100,
    "top": [
     {
      "name": "Victoria Broderick",
@@ -9967,7 +9967,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -4.94,
-   "lead_votes": 10567,
+   "lead_votes": 10560,
    "reporting": 99,
    "top": [
     {
@@ -9994,8 +9994,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -3.26,
-   "lead_votes": 7773,
+   "margin": -3.23,
+   "lead_votes": 7711,
    "reporting": 99,
    "top": [
     {
@@ -10022,8 +10022,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -2.17,
-   "lead_votes": 5233,
+   "margin": -2.16,
+   "lead_votes": 5208,
    "reporting": 99,
    "top": [
     {
@@ -10050,8 +10050,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -5.27,
-   "lead_votes": 11639,
+   "margin": -5.26,
+   "lead_votes": 11627,
    "reporting": 99,
    "top": [
     {
@@ -10078,8 +10078,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -1.13,
-   "lead_votes": 2539,
+   "margin": -1.11,
+   "lead_votes": 2510,
    "reporting": 99,
    "top": [
     {
@@ -12878,8 +12878,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 5.16,
-   "lead_votes": 240076,
+   "margin": 5.19,
+   "lead_votes": 241763,
    "reporting": 99,
    "top": [
     {
@@ -13046,9 +13046,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -12.17,
-   "lead_votes": 251483,
-   "reporting": 99,
+   "margin": -12.15,
+   "lead_votes": 251279,
+   "reporting": 100,
    "top": [
     {
      "name": "Bill Hagerty",
@@ -13187,5 +13187,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-02T14:58+00:00"
+ "updated": "2026-12-03T17:06+00:00"
 }

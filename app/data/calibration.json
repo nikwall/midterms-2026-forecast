@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:58+00:00",
+ "updated": "2026-12-03T17:06+00:00",
  "frozen": "2026-11-02T21:02+00:00",
  "views": {
   "all|leaders": {
@@ -416,7 +416,7 @@
      "division": "East North Central",
      "region": "Midwest",
      "n": 13,
-     "miss": 4.2,
+     "miss": 4.3,
      "se": 0.9
     },
     {
@@ -457,8 +457,8 @@
      "won": 1,
      "status": "called",
      "margin": 0.18,
-     "lead_votes": 361,
-     "reporting": 99,
+     "lead_votes": 359,
+     "reporting": 100,
      "top": [
       {
        "name": "Victoria Broderick",
@@ -1423,7 +1423,7 @@
      "division": "East North Central",
      "region": "Midwest",
      "n": 11,
-     "miss": 4.5,
+     "miss": 4.6,
      "se": 1.0
     },
     {
@@ -1464,8 +1464,8 @@
      "won": 1,
      "status": "called",
      "margin": 0.18,
-     "lead_votes": 361,
-     "reporting": 99,
+     "lead_votes": 359,
+     "reporting": 100,
      "top": [
       {
        "name": "Victoria Broderick",
@@ -1716,20 +1716,20 @@
      "p": 0.197,
      "won": 1,
      "status": "called",
-     "margin": 5.86,
-     "lead_votes": 18863,
-     "reporting": 98,
+     "margin": 6.29,
+     "lead_votes": 20437,
+     "reporting": 99,
      "top": [
       {
        "name": "Teresa Benitez-Thompson",
        "party": "D",
-       "pct": 50.2,
+       "pct": 50.4,
        "incumbent": false
       },
       {
        "name": "David Flippo",
        "party": "R",
-       "pct": 44.3,
+       "pct": 44.1,
        "incumbent": false
       }
      ]
@@ -2531,8 +2531,8 @@
      "p": 0.788,
      "won": 1,
      "status": "called",
-     "margin": 5.16,
-     "lead_votes": 240076,
+     "margin": 5.19,
+     "lead_votes": 241763,
      "reporting": 99,
      "top": [
       {
@@ -3339,7 +3339,7 @@
      "division": "East North Central",
      "region": "Midwest",
      "n": 13,
-     "miss": 4.2,
+     "miss": 4.3,
      "se": 0.9
     },
     {
@@ -3371,7 +3371,7 @@
      "se": 1.1
     }
    ],
-   "mean_miss": 4.5,
+   "mean_miss": 4.6,
    "n_miss": 87,
    "surprises": [
     {
@@ -3380,8 +3380,8 @@
      "won": 1,
      "status": "called",
      "margin": 0.18,
-     "lead_votes": 361,
-     "reporting": 99,
+     "lead_votes": 359,
+     "reporting": 100,
      "top": [
       {
        "name": "Victoria Broderick",
@@ -4345,7 +4345,7 @@
      "division": "East North Central",
      "region": "Midwest",
      "n": 11,
-     "miss": 4.5,
+     "miss": 4.6,
      "se": 1.0
     },
     {
@@ -4386,8 +4386,8 @@
      "won": 1,
      "status": "called",
      "margin": 0.18,
-     "lead_votes": 361,
-     "reporting": 99,
+     "lead_votes": 359,
+     "reporting": 100,
      "top": [
       {
        "name": "Victoria Broderick",
@@ -4638,20 +4638,20 @@
      "p": 0.197,
      "won": 1,
      "status": "called",
-     "margin": 5.86,
-     "lead_votes": 18863,
-     "reporting": 98,
+     "margin": 6.29,
+     "lead_votes": 20437,
+     "reporting": 99,
      "top": [
       {
        "name": "Teresa Benitez-Thompson",
        "party": "D",
-       "pct": 50.2,
+       "pct": 50.4,
        "incumbent": false
       },
       {
        "name": "David Flippo",
        "party": "R",
-       "pct": 44.3,
+       "pct": 44.1,
        "incumbent": false
       }
      ]
@@ -5453,8 +5453,8 @@
      "p": 0.788,
      "won": 1,
      "status": "called",
-     "margin": 5.16,
-     "lead_votes": 240076,
+     "margin": 5.19,
+     "lead_votes": 241763,
      "reporting": 99,
      "top": [
       {
@@ -6155,9 +6155,9 @@
  },
  "environment": 8.23,
  "national": {
-  "dem": 66972666,
-  "rep": 50233660,
-  "total": 118928336,
+  "dem": 66980694,
+  "rep": 50236078,
+  "total": 118930810,
   "share_counted": 99,
   "margin": 14.1
  },
