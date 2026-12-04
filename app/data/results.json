@@ -30,9 +30,9 @@
   "not_called": 0
  },
  "national": {
-  "dem": 67076653,
-  "rep": 50236500,
-  "total": 118930623,
+  "dem": 67076661,
+  "rep": 50236502,
+  "total": 118930633,
   "share_counted": 99,
   "margin": 14.2
  },
@@ -3919,7 +3919,7 @@
    "leader_name": null,
    "margin": 46.3,
    "lead_votes": 104194,
-   "reporting": 98,
+   "reporting": 99,
    "top": [
     {
      "name": "Donna Miller",
@@ -4198,7 +4198,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -38.98,
-   "lead_votes": 109997,
+   "lead_votes": 109996,
    "reporting": 99,
    "top": [
     {
@@ -4282,7 +4282,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -33.73,
-   "lead_votes": 97330,
+   "lead_votes": 97325,
    "reporting": 99,
    "top": [
     {
@@ -4311,7 +4311,7 @@
    "leader_name": null,
    "margin": -17.39,
    "lead_votes": 51515,
-   "reporting": 97,
+   "reporting": 99,
    "top": [
     {
      "name": "Darin LaHood",
@@ -4339,7 +4339,7 @@
    "leader_name": null,
    "margin": 20.35,
    "lead_votes": 48098,
-   "reporting": 95,
+   "reporting": 99,
    "top": [
     {
      "name": "Eric Sorensen",
@@ -12480,7 +12480,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 25.73,
-   "lead_votes": 1086285,
+   "lead_votes": 1086291,
    "reporting": 99,
    "top": [
     {
@@ -13208,5 +13208,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-04T09:33+00:00"
+ "updated": "2026-12-04T20:31+00:00"
 }
