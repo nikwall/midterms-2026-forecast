@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:06+00:00",
+ "updated": "2026-12-04T09:33+00:00",
  "frozen": "2026-11-02T21:02+00:00",
  "views": {
   "all|leaders": {
@@ -2927,19 +2927,20 @@
    }
   },
   "all|called": {
-   "n": 467,
-   "actual": 281,
-   "expected": 258.9,
-   "share_sims_below": 0.8552,
-   "brier": 0.0393,
-   "n_non_safe": 87,
-   "brier_non_safe": 0.1883,
-   "favourite_won": 0.9443,
+   "n": 468,
+   "actual": 282,
+   "expected": 259.3,
+   "share_sims_below": 0.8563,
+   "brier": 0.0401,
+   "n_non_safe": 88,
+   "brier_non_safe": 0.191,
+   "favourite_won": 0.9423,
    "wrong": [
     "S-IA",
     "S-SC",
     "S-MS",
     "H-WI-01",
+    "H-MN-01",
     "H-MI-04",
     "H-NV-02",
     "H-IN-05",
@@ -2976,10 +2977,10 @@
     {
      "scope": "all",
      "party": "R",
-     "n": 212,
-     "chance": 0.9466,
-     "won": 0.8774,
-     "expected": 200.7,
+     "n": 213,
+     "chance": 0.9452,
+     "won": 0.8732,
+     "expected": 201.3,
      "actual": 186
     },
     {
@@ -2994,10 +2995,10 @@
     {
      "scope": "non-safe",
      "party": "R",
-     "n": 51,
-     "chance": 0.8068,
-     "won": 0.5294,
-     "expected": 41.1,
+     "n": 52,
+     "chance": 0.8038,
+     "won": 0.5192,
+     "expected": 41.8,
      "actual": 27
     }
    ],
@@ -3083,14 +3084,14 @@
     },
     {
      "region": "Midwest",
-     "n": 98,
-     "expected": 49.8,
-     "actual": 56,
-     "brier": 0.0402,
-     "n_non_safe": 24,
-     "expected_non_safe": 12.8,
-     "actual_non_safe": 19,
-     "upsets_d": 7,
+     "n": 99,
+     "expected": 50.1,
+     "actual": 57,
+     "brier": 0.044,
+     "n_non_safe": 25,
+     "expected_non_safe": 13.1,
+     "actual_non_safe": 20,
+     "upsets_d": 8,
      "upsets_r": 0,
      "brackets": [
       {
@@ -3123,9 +3124,9 @@
        "bracket": "35–65%",
        "lo": 0.35,
        "hi": 0.65,
-       "n": 4,
-       "mean_p": 0.4345,
-       "wins": 4,
+       "n": 5,
+       "mean_p": 0.4179,
+       "wins": 5,
        "freq": 1.0,
        "band": [
         0.0,
@@ -3352,8 +3353,8 @@
     {
      "division": "West North Central",
      "region": "Midwest",
-     "n": 11,
-     "miss": 2.6,
+     "n": 12,
+     "miss": 2.5,
      "se": 0.7
     },
     {
@@ -3371,8 +3372,8 @@
      "se": 1.1
     }
    ],
-   "mean_miss": 4.6,
-   "n_miss": 87,
+   "mean_miss": 4.5,
+   "n_miss": 88,
    "surprises": [
     {
      "race_id": "H-TN-04",
@@ -3653,10 +3654,10 @@
    ],
    "series": {
     "us": {
-     "n": 457,
-     "brier": 0.0401,
-     "expected": 250.8,
-     "actual": 273,
+     "n": 458,
+     "brier": 0.0409,
+     "expected": 251.1,
+     "actual": 274,
      "brackets": [
       {
        "bracket": "0–5%",
@@ -3701,9 +3702,9 @@
        "bracket": "35–65%",
        "lo": 0.35,
        "hi": 0.65,
-       "n": 9,
-       "mean_p": 0.488,
-       "wins": 9,
+       "n": 10,
+       "mean_p": 0.4743,
+       "wins": 10,
        "freq": 1.0,
        "band": [
         0.0,
@@ -3752,10 +3753,10 @@
      ]
     },
     "market": {
-     "n": 457,
-     "brier": 0.0345,
-     "expected": 256.4,
-     "actual": 273,
+     "n": 458,
+     "brier": 0.0353,
+     "expected": 256.8,
+     "actual": 274,
      "brackets": [
       {
        "bracket": "0–5%",
@@ -3780,10 +3781,10 @@
       },
       {
        "bracket": "35–65%",
-       "n": 26,
-       "mean_p": 0.4593,
-       "wins": 20,
-       "freq": 0.7692
+       "n": 27,
+       "mean_p": 0.4569,
+       "wins": 21,
+       "freq": 0.7778
       },
       {
        "bracket": "65–80%",
@@ -3809,10 +3810,10 @@
      ]
     },
     "fundamentals": {
-     "n": 457,
-     "brier": 0.0548,
-     "expected": 244.7,
-     "actual": 273,
+     "n": 458,
+     "brier": 0.056,
+     "expected": 245.0,
+     "actual": 274,
      "brackets": [
       {
        "bracket": "0–5%",
@@ -3830,10 +3831,10 @@
       },
       {
        "bracket": "20–35%",
-       "n": 20,
-       "mean_p": 0.2643,
-       "wins": 10,
-       "freq": 0.5
+       "n": 21,
+       "mean_p": 0.2628,
+       "wins": 11,
+       "freq": 0.5238
       },
       {
        "bracket": "35–65%",
@@ -3866,10 +3867,10 @@
      ]
     },
     "mix": {
-     "n": 457,
-     "brier": 0.0344,
-     "expected": 256.5,
-     "actual": 273,
+     "n": 458,
+     "brier": 0.035,
+     "expected": 256.9,
+     "actual": 274,
      "brackets": [
       {
        "bracket": "0–5%",
@@ -3881,35 +3882,35 @@
       {
        "bracket": "5–20%",
        "n": 52,
-       "mean_p": 0.0993,
+       "mean_p": 0.0998,
        "wins": 3,
        "freq": 0.0577
       },
       {
        "bracket": "20–35%",
        "n": 13,
-       "mean_p": 0.2725,
+       "mean_p": 0.274,
        "wins": 7,
        "freq": 0.5385
       },
       {
        "bracket": "35–65%",
-       "n": 26,
-       "mean_p": 0.4499,
-       "wins": 18,
-       "freq": 0.6923
+       "n": 27,
+       "mean_p": 0.4522,
+       "wins": 19,
+       "freq": 0.7037
       },
       {
        "bracket": "65–80%",
        "n": 16,
-       "mean_p": 0.7338,
+       "mean_p": 0.7325,
        "wins": 16,
        "freq": 1.0
       },
       {
        "bracket": "80–95%",
        "n": 31,
-       "mean_p": 0.893,
+       "mean_p": 0.8901,
        "wins": 31,
        "freq": 1.0
       },
@@ -3925,27 +3926,28 @@
    },
    "mix": {
     "weights": {
-     "market": 0.82,
-     "polls": 0.18,
+     "market": 0.78,
+     "polls": 0.22,
      "fundamentals": 0.0
     },
     "states": {
-     "mix": 0.0351,
-     "lookup": 0.0481
+     "mix": 0.0357,
+     "lookup": 0.048
     }
    }
   },
   "house|called": {
-   "n": 432,
-   "actual": 259,
-   "expected": 240.1,
-   "share_sims_below": 0.8544,
-   "brier": 0.0377,
-   "n_non_safe": 75,
-   "brier_non_safe": 0.1915,
-   "favourite_won": 0.9468,
+   "n": 433,
+   "actual": 260,
+   "expected": 240.4,
+   "share_sims_below": 0.8557,
+   "brier": 0.0386,
+   "n_non_safe": 76,
+   "brier_non_safe": 0.1945,
+   "favourite_won": 0.9446,
    "wrong": [
     "H-WI-01",
+    "H-MN-01",
     "H-MI-04",
     "H-NV-02",
     "H-IN-05",
@@ -3982,10 +3984,10 @@
     {
      "scope": "all",
      "party": "R",
-     "n": 196,
-     "chance": 0.9492,
-     "won": 0.8827,
-     "expected": 186.0,
+     "n": 197,
+     "chance": 0.9476,
+     "won": 0.8782,
+     "expected": 186.7,
      "actual": 173
     },
     {
@@ -4000,10 +4002,10 @@
     {
      "scope": "non-safe",
      "party": "R",
-     "n": 46,
-     "chance": 0.8113,
-     "won": 0.5435,
-     "expected": 37.3,
+     "n": 47,
+     "chance": 0.8078,
+     "won": 0.5319,
+     "expected": 38.0,
      "actual": 25
     }
    ],
@@ -4089,14 +4091,14 @@
     },
     {
      "region": "Midwest",
-     "n": 90,
-     "expected": 44.8,
-     "actual": 50,
-     "brier": 0.0384,
-     "n_non_safe": 18,
-     "expected_non_safe": 8.8,
-     "actual_non_safe": 14,
-     "upsets_d": 6,
+     "n": 91,
+     "expected": 45.1,
+     "actual": 51,
+     "brier": 0.0426,
+     "n_non_safe": 19,
+     "expected_non_safe": 9.1,
+     "actual_non_safe": 15,
+     "upsets_d": 7,
      "upsets_r": 0,
      "brackets": [
       {
@@ -4129,9 +4131,9 @@
        "bracket": "35–65%",
        "lo": 0.35,
        "hi": 0.65,
-       "n": 3,
-       "mean_p": 0.4209,
-       "wins": 3,
+       "n": 4,
+       "mean_p": 0.4035,
+       "wins": 4,
        "freq": 1.0,
        "band": [
         0.0,
@@ -4358,9 +4360,9 @@
     {
      "division": "West North Central",
      "region": "Midwest",
-     "n": 7,
-     "miss": 2.7,
-     "se": 0.7
+     "n": 8,
+     "miss": 2.6,
+     "se": 0.6
     },
     {
      "division": "Pacific",
@@ -4378,7 +4380,7 @@
     }
    ],
    "mean_miss": 4.7,
-   "n_miss": 75,
+   "n_miss": 76,
    "surprises": [
     {
      "race_id": "H-TN-04",
@@ -4659,10 +4661,10 @@
    ],
    "series": {
     "us": {
-     "n": 422,
-     "brier": 0.0386,
-     "expected": 231.9,
-     "actual": 251,
+     "n": 423,
+     "brier": 0.0395,
+     "expected": 232.3,
+     "actual": 252,
      "brackets": [
       {
        "bracket": "0–5%",
@@ -4707,9 +4709,9 @@
        "bracket": "35–65%",
        "lo": 0.35,
        "hi": 0.65,
-       "n": 8,
-       "mean_p": 0.4896,
-       "wins": 8,
+       "n": 9,
+       "mean_p": 0.4742,
+       "wins": 9,
        "freq": 1.0,
        "band": [
         0.0,
@@ -4758,10 +4760,10 @@
      ]
     },
     "market": {
-     "n": 422,
-     "brier": 0.0325,
-     "expected": 237.5,
-     "actual": 251,
+     "n": 423,
+     "brier": 0.0333,
+     "expected": 237.9,
+     "actual": 252,
      "brackets": [
       {
        "bracket": "0–5%",
@@ -4786,10 +4788,10 @@
       },
       {
        "bracket": "35–65%",
-       "n": 24,
-       "mean_p": 0.4504,
-       "wins": 18,
-       "freq": 0.75
+       "n": 25,
+       "mean_p": 0.4482,
+       "wins": 19,
+       "freq": 0.76
       },
       {
        "bracket": "65–80%",
@@ -4815,10 +4817,10 @@
      ]
     },
     "fundamentals": {
-     "n": 422,
-     "brier": 0.0498,
-     "expected": 228.1,
-     "actual": 251,
+     "n": 423,
+     "brier": 0.0511,
+     "expected": 228.3,
+     "actual": 252,
      "brackets": [
       {
        "bracket": "0–5%",
@@ -4836,10 +4838,10 @@
       },
       {
        "bracket": "20–35%",
-       "n": 15,
-       "mean_p": 0.2697,
-       "wins": 8,
-       "freq": 0.5333
+       "n": 16,
+       "mean_p": 0.2674,
+       "wins": 9,
+       "freq": 0.5625
       },
       {
        "bracket": "35–65%",
@@ -4872,10 +4874,10 @@
      ]
     },
     "mix": {
-     "n": 422,
-     "brier": 0.0325,
-     "expected": 237.5,
-     "actual": 251,
+     "n": 423,
+     "brier": 0.0333,
+     "expected": 237.9,
+     "actual": 252,
      "brackets": [
       {
        "bracket": "0–5%",
@@ -4887,43 +4889,43 @@
       {
        "bracket": "5–20%",
        "n": 47,
-       "mean_p": 0.0974,
+       "mean_p": 0.0979,
        "wins": 2,
        "freq": 0.0426
       },
       {
        "bracket": "20–35%",
-       "n": 14,
-       "mean_p": 0.2737,
+       "n": 13,
+       "mean_p": 0.2722,
        "wins": 7,
-       "freq": 0.5
+       "freq": 0.5385
       },
       {
        "bracket": "35–65%",
-       "n": 23,
-       "mean_p": 0.4576,
-       "wins": 17,
-       "freq": 0.7391
+       "n": 25,
+       "mean_p": 0.4558,
+       "wins": 18,
+       "freq": 0.72
       },
       {
        "bracket": "65–80%",
-       "n": 7,
-       "mean_p": 0.7482,
-       "wins": 7,
+       "n": 8,
+       "mean_p": 0.7472,
+       "wins": 8,
        "freq": 1.0
       },
       {
        "bracket": "80–95%",
-       "n": 32,
-       "mean_p": 0.8967,
-       "wins": 32,
+       "n": 30,
+       "mean_p": 0.8937,
+       "wins": 30,
        "freq": 1.0
       },
       {
        "bracket": "95–100%",
-       "n": 185,
-       "mean_p": 0.9837,
-       "wins": 185,
+       "n": 186,
+       "mean_p": 0.9835,
+       "wins": 186,
        "freq": 1.0
       }
      ]
@@ -4931,13 +4933,13 @@
    },
    "mix": {
     "weights": {
-     "market": 0.96,
-     "polls": 0.04,
+     "market": 0.9,
+     "polls": 0.1,
      "fundamentals": 0.0
     },
     "states": {
-     "mix": 0.0331,
-     "lookup": 0.0474
+     "mix": 0.0341,
+     "lookup": 0.0473
     }
    }
   },
@@ -5925,23 +5927,23 @@
   "called": [
    {
     "name": "All races",
-    "n": 457,
+    "n": 458,
     "weights": {
-     "market": 0.82,
-     "polls": 0.18,
+     "market": 0.78,
+     "polls": 0.22,
      "fundamentals": 0.0
     },
-    "brier": 0.0344
+    "brier": 0.035
    },
    {
     "name": "House",
-    "n": 422,
+    "n": 423,
     "weights": {
-     "market": 0.96,
-     "polls": 0.04,
+     "market": 0.9,
+     "polls": 0.1,
      "fundamentals": 0.0
     },
-    "brier": 0.0325
+    "brier": 0.0333
    },
    {
     "name": "Senate",
@@ -5965,13 +5967,13 @@
    },
    {
     "name": "Midwest",
-    "n": 98,
+    "n": 99,
     "weights": {
-     "market": 0.4,
-     "polls": 0.6,
+     "market": 0.34,
+     "polls": 0.66,
      "fundamentals": 0.0
     },
-    "brier": 0.031
+    "brier": 0.0331
    },
    {
     "name": "South",
@@ -6002,7 +6004,7 @@
     219,
     265
    ],
-   "called": 259,
+   "called": 260,
    "with_leaders": 260,
    "off_by": 22,
    "independent_ci80": [
@@ -6155,11 +6157,11 @@
  },
  "environment": 8.23,
  "national": {
-  "dem": 66980694,
-  "rep": 50236078,
-  "total": 118930810,
+  "dem": 67076653,
+  "rep": 50236500,
+  "total": 118930623,
   "share_counted": 99,
-  "margin": 14.1
+  "margin": 14.2
  },
  "senate": {
   "p_control": 0.7754,

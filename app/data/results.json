@@ -1,18 +1,18 @@
 {
  "house": {
   "called": {
-   "D": 259,
+   "D": 260,
    "R": 173,
    "O": 0
   },
   "leading": {
-   "D": 1,
+   "D": 0,
    "R": 0,
    "O": 0
   },
   "runoff": 2,
   "disputed": 0,
-  "not_called": 3
+  "not_called": 2
  },
  "senate": {
   "called": {
@@ -30,11 +30,11 @@
   "not_called": 0
  },
  "national": {
-  "dem": 66980694,
-  "rep": 50236078,
-  "total": 118930810,
+  "dem": 67076653,
+  "rep": 50236500,
+  "total": 118930623,
   "share_counted": 99,
-  "margin": 14.1
+  "margin": 14.2
  },
  "control": {
   "house": {
@@ -5088,14 +5088,20 @@
    "leader": null,
    "leader_name": null,
    "margin": null,
-   "lead_votes": null,
-   "reporting": 83,
+   "lead_votes": 228936,
+   "reporting": 0,
    "top": [
     {
-     "name": "Jim McGovern",
+     "name": "James McGovern",
      "party": "D",
-     "pct": 100.0,
+     "pct": 97.7,
      "incumbent": true
+    },
+    {
+     "name": "Total Write-ins",
+     "party": "O",
+     "pct": 2.3,
+     "incumbent": false
     }
    ]
   },
@@ -5166,14 +5172,20 @@
    "leader": null,
    "leader_name": null,
    "margin": null,
-   "lead_votes": null,
-   "reporting": 87,
+   "lead_votes": 228459,
+   "reporting": 0,
    "top": [
     {
      "name": "Katherine Clark",
      "party": "D",
-     "pct": 100.0,
+     "pct": 97.8,
      "incumbent": true
+    },
+    {
+     "name": "Total Write-ins",
+     "party": "O",
+     "pct": 2.2,
+     "incumbent": false
     }
    ]
   },
@@ -5216,14 +5228,20 @@
    "leader": null,
    "leader_name": null,
    "margin": null,
-   "lead_votes": null,
-   "reporting": 83,
+   "lead_votes": 180604,
+   "reporting": 0,
    "top": [
     {
      "name": "Ayanna Pressley",
      "party": "D",
-     "pct": 100.0,
+     "pct": 97.3,
      "incumbent": true
+    },
+    {
+     "name": "Total Write-ins",
+     "party": "O",
+     "pct": 2.7,
+     "incumbent": false
     }
    ]
   },
@@ -5295,18 +5313,18 @@
    "leader_name": null,
    "margin": -4.41,
    "lead_votes": 13971,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Andy Harris",
      "party": "R",
-     "pct": 52.2,
+     "pct": 52.1,
      "incumbent": true
     },
     {
      "name": "Dan Schwartz",
      "party": "D",
-     "pct": 47.8,
+     "pct": 47.7,
      "incumbent": false
     }
    ]
@@ -5321,14 +5339,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 30.34,
+   "margin": 30.28,
    "lead_votes": 88391,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
-     "name": "Johnny  Olszewski",
+     "name": "Johnny Olszewski",
      "party": "D",
-     "pct": 65.2,
+     "pct": 65.0,
      "incumbent": true
     },
     {
@@ -5349,20 +5367,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 35.88,
+   "margin": 35.77,
    "lead_votes": 111999,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Sarah Elfreth",
      "party": "D",
-     "pct": 67.9,
+     "pct": 67.7,
      "incumbent": true
     },
     {
      "name": "Berney Flowers",
      "party": "R",
-     "pct": 32.1,
+     "pct": 32.0,
      "incumbent": false
     }
    ]
@@ -5377,20 +5395,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 83.43,
-   "lead_votes": 169175,
-   "reporting": 96,
+   "margin": 83.32,
+   "lead_votes": 173936,
+   "reporting": 100,
    "top": [
     {
      "name": "Glenn Ivey",
      "party": "D",
-     "pct": 89.4,
+     "pct": 89.3,
      "incumbent": true
     },
     {
      "name": "George McDermott",
      "party": "R",
-     "pct": 6.0,
+     "pct": 5.9,
      "incumbent": false
     }
    ]
@@ -5405,20 +5423,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 42.32,
-   "lead_votes": 135857,
-   "reporting": 99,
+   "margin": 42.16,
+   "lead_votes": 136765,
+   "reporting": 100,
    "top": [
     {
      "name": "Adrian Boafo",
      "party": "D",
-     "pct": 71.2,
+     "pct": 70.7,
      "incumbent": false
     },
     {
      "name": "Chris Chaffee",
      "party": "R",
-     "pct": 28.8,
+     "pct": 28.6,
      "incumbent": false
     }
    ]
@@ -5433,20 +5451,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 21.75,
+   "margin": 21.69,
    "lead_votes": 60349,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "April McClain Delaney",
      "party": "D",
-     "pct": 59.5,
+     "pct": 59.3,
      "incumbent": true
     },
     {
      "name": "Robin Ficker",
      "party": "R",
-     "pct": 37.7,
+     "pct": 37.6,
      "incumbent": false
     }
    ]
@@ -5461,14 +5479,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 70.92,
+   "margin": 70.64,
    "lead_votes": 155166,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Kweisi Mfume",
      "party": "D",
-     "pct": 85.5,
+     "pct": 85.1,
      "incumbent": true
     },
     {
@@ -5489,14 +5507,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 69.04,
-   "lead_votes": 203002,
-   "reporting": 99,
+   "margin": 68.92,
+   "lead_votes": 203003,
+   "reporting": 100,
    "top": [
     {
      "name": "Jamie Raskin",
      "party": "D",
-     "pct": 83.7,
+     "pct": 83.5,
      "incumbent": true
     },
     {
@@ -5928,14 +5946,17 @@
    ]
   },
   "H-MN-01": {
-   "status": "counting",
-   "winner": null,
-   "winner_name": null,
-   "called_by": [],
-   "leader": "D",
-   "leader_name": "Jake Johnson",
+   "status": "called",
+   "winner": "D",
+   "winner_name": "Jake Johnson",
+   "called_by": [
+    "CNN",
+    "NYT"
+   ],
+   "leader": null,
+   "leader_name": null,
    "margin": 0.1,
-   "lead_votes": 321,
+   "lead_votes": 317,
    "reporting": 99,
    "top": [
     {
@@ -5947,7 +5968,7 @@
     {
      "name": "Brad Finstad",
      "party": "R",
-     "pct": 49.9,
+     "pct": 50.0,
      "incumbent": true
     }
    ]
@@ -12710,14 +12731,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -10.45,
+   "margin": -10.44,
    "lead_votes": 51119,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Kurt Alme",
      "party": "R",
-     "pct": 48.2,
+     "pct": 48.1,
      "incumbent": false
     },
     {
@@ -13187,5 +13208,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-03T17:06+00:00"
+ "updated": "2026-12-04T09:33+00:00"
 }
