@@ -30,8 +30,8 @@
   "not_called": 0
  },
  "national": {
-  "dem": 67076664,
-  "rep": 50236517,
+  "dem": 67079807,
+  "rep": 50237609,
   "total": 118930653,
   "share_counted": 99,
   "margin": 14.2
@@ -6179,8 +6179,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 67.55,
-   "lead_votes": 156813,
+   "margin": 67.63,
+   "lead_votes": 157571,
    "reporting": 99,
    "top": [
     {
@@ -6207,14 +6207,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 4.93,
-   "lead_votes": 16352,
+   "margin": 4.97,
+   "lead_votes": 16506,
    "reporting": 99,
    "top": [
     {
      "name": "Fred Wellman",
      "party": "D",
-     "pct": 51.1,
+     "pct": 51.2,
      "incumbent": false
     },
     {
@@ -6235,9 +6235,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -8.47,
-   "lead_votes": 23939,
-   "reporting": 99,
+   "margin": -8.44,
+   "lead_votes": 23867,
+   "reporting": 100,
    "top": [
     {
      "name": "Bob Onder",
@@ -6263,9 +6263,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -25.95,
-   "lead_votes": 65072,
-   "reporting": 99,
+   "margin": -25.88,
+   "lead_votes": 65006,
+   "reporting": 100,
    "top": [
     {
      "name": "Mark Alford",
@@ -6291,14 +6291,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 41.36,
-   "lead_votes": 106684,
+   "margin": 41.51,
+   "lead_votes": 107692,
    "reporting": 99,
    "top": [
     {
      "name": "Emanuel Cleaver",
      "party": "D",
-     "pct": 69.5,
+     "pct": 69.6,
      "incumbent": true
     },
     {
@@ -6319,14 +6319,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -19.74,
-   "lead_votes": 50914,
-   "reporting": 99,
+   "margin": -19.64,
+   "lead_votes": 50730,
+   "reporting": 100,
    "top": [
     {
      "name": "Chris Stigall",
      "party": "R",
-     "pct": 58.7,
+     "pct": 58.6,
      "incumbent": false
     },
     {
@@ -6347,9 +6347,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -26.78,
-   "lead_votes": 68227,
-   "reporting": 99,
+   "margin": -26.76,
+   "lead_votes": 68232,
+   "reporting": 100,
    "top": [
     {
      "name": "Eric Burlison",
@@ -6375,14 +6375,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -38.4,
-   "lead_votes": 86013,
+   "margin": -38.42,
+   "lead_votes": 86199,
    "reporting": 99,
    "top": [
     {
      "name": "Jason Smith",
      "party": "R",
-     "pct": 67.6,
+     "pct": 67.7,
      "incumbent": true
     },
     {
@@ -13208,5 +13208,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-05T02:49+00:00"
+ "updated": "2026-12-05T20:07+00:00"
 }
