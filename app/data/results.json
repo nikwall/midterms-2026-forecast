@@ -30,9 +30,9 @@
   "not_called": 0
  },
  "national": {
-  "dem": 67076661,
-  "rep": 50236502,
-  "total": 118930633,
+  "dem": 67076664,
+  "rep": 50236517,
+  "total": 118930653,
   "share_counted": 99,
   "margin": 14.2
  },
@@ -6264,7 +6264,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -25.95,
-   "lead_votes": 65060,
+   "lead_votes": 65072,
    "reporting": 99,
    "top": [
     {
@@ -13208,5 +13208,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-04T20:31+00:00"
+ "updated": "2026-12-05T02:49+00:00"
 }
