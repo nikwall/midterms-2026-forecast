@@ -30,8 +30,8 @@
   "not_called": 0
  },
  "national": {
-  "dem": 67212464,
-  "rep": 50271714,
+  "dem": 67212510,
+  "rep": 50271880,
   "total": 119062707,
   "share_counted": 99,
   "margin": 14.2
@@ -9343,20 +9343,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -22.88,
-   "lead_votes": 61723,
+   "margin": -22.9,
+   "lead_votes": 61838,
    "reporting": 99,
    "top": [
     {
      "name": "Dan Meuser",
      "party": "R",
-     "pct": 61.4,
+     "pct": 61.5,
      "incumbent": true
     },
     {
      "name": "Rachel Wallace",
      "party": "D",
-     "pct": 38.6,
+     "pct": 38.5,
      "incumbent": false
     }
    ]
@@ -13208,5 +13208,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-08T04:07+00:00"
+ "updated": "2026-12-08T17:55+00:00"
 }
