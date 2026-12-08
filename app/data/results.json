@@ -30,9 +30,9 @@
   "not_called": 0
  },
  "national": {
-  "dem": 67079807,
-  "rep": 50237609,
-  "total": 118930653,
+  "dem": 67212464,
+  "rep": 50271714,
+  "total": 119062707,
   "share_counted": 99,
   "margin": 14.2
  },
@@ -648,7 +648,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 17.96,
-   "lead_votes": 52142,
+   "lead_votes": 52147,
    "reporting": 99,
    "top": [
     {
@@ -676,7 +676,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 33.21,
-   "lead_votes": 107506,
+   "lead_votes": 107525,
    "reporting": 99,
    "top": [
     {
@@ -732,7 +732,7 @@
    "leader": null,
    "leader_name": null,
    "margin": null,
-   "lead_votes": 13055,
+   "lead_votes": 13062,
    "reporting": 99,
    "top": [
     {
@@ -759,8 +759,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -11.14,
-   "lead_votes": 33115,
+   "margin": -11.16,
+   "lead_votes": 33159,
    "reporting": 99,
    "top": [
     {
@@ -844,7 +844,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 47.29,
-   "lead_votes": 123733,
+   "lead_votes": 123735,
    "reporting": 99,
    "top": [
     {
@@ -928,7 +928,7 @@
    "leader": null,
    "leader_name": null,
    "margin": null,
-   "lead_votes": 19920,
+   "lead_votes": 19921,
    "reporting": 99,
    "top": [
     {
@@ -1040,7 +1040,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 59.91,
-   "lead_votes": 147753,
+   "lead_votes": 147754,
    "reporting": 99,
    "top": [
     {
@@ -1151,8 +1151,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 44.14,
-   "lead_votes": 138036,
+   "margin": 44.11,
+   "lead_votes": 138138,
    "reporting": 99,
    "top": [
     {
@@ -1180,7 +1180,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -22.02,
-   "lead_votes": 55779,
+   "lead_votes": 55782,
    "reporting": 99,
    "top": [
     {
@@ -1291,20 +1291,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 32.87,
-   "lead_votes": 97593,
+   "margin": 33.11,
+   "lead_votes": 99048,
    "reporting": 99,
    "top": [
     {
      "name": "Salud Carbajal",
      "party": "D",
-     "pct": 66.4,
+     "pct": 66.6,
      "incumbent": true
     },
     {
      "name": "Bob Smith",
      "party": "R",
-     "pct": 33.6,
+     "pct": 33.4,
      "incumbent": false
     }
    ]
@@ -7719,20 +7719,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 10.1,
-   "lead_votes": 27737,
-   "reporting": 97,
+   "margin": 10.39,
+   "lead_votes": 28804,
+   "reporting": 98,
    "top": [
     {
      "name": "Tom Suozzi",
      "party": "D",
-     "pct": 54.9,
+     "pct": 55.1,
      "incumbent": true
     },
     {
      "name": "Michael LiPetri",
      "party": "R",
-     "pct": 44.8,
+     "pct": 44.7,
      "incumbent": false
     }
    ]
@@ -7775,20 +7775,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 61.24,
-   "lead_votes": 98849,
-   "reporting": 94,
+   "margin": 61.52,
+   "lead_votes": 103329,
+   "reporting": 98,
    "top": [
     {
      "name": "Gregory Meeks",
      "party": "D",
-     "pct": 80.5,
+     "pct": 80.6,
      "incumbent": true
     },
     {
      "name": "George Marsh",
      "party": "R",
-     "pct": 19.3,
+     "pct": 19.1,
      "incumbent": false
     }
    ]
@@ -7803,20 +7803,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 38.03,
-   "lead_votes": 51249,
-   "reporting": 94,
+   "margin": 38.57,
+   "lead_votes": 54981,
+   "reporting": 99,
    "top": [
     {
      "name": "Grace Meng",
      "party": "D",
-     "pct": 68.6,
+     "pct": 68.9,
      "incumbent": true
     },
     {
      "name": "Joseph Chou",
      "party": "R",
-     "pct": 30.6,
+     "pct": 30.3,
      "incumbent": false
     }
    ]
@@ -7831,20 +7831,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 68.31,
-   "lead_votes": 110809,
-   "reporting": 93,
+   "margin": 69.09,
+   "lead_votes": 124985,
+   "reporting": 99,
    "top": [
     {
      "name": "Claire Valdez",
      "party": "D",
-     "pct": 83.3,
+     "pct": 83.7,
      "incumbent": false
     },
     {
      "name": "Melvin Rivera",
      "party": "R",
-     "pct": 15.0,
+     "pct": 14.6,
      "incumbent": false
     }
    ]
@@ -7859,9 +7859,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 59.25,
-   "lead_votes": 96228,
-   "reporting": 92,
+   "margin": 59.07,
+   "lead_votes": 101654,
+   "reporting": 97,
    "top": [
     {
      "name": "Hakeem Jeffries",
@@ -7872,7 +7872,7 @@
     {
      "name": "Lewis Mizrahi",
      "party": "R",
-     "pct": 19.7,
+     "pct": 19.8,
      "incumbent": false
     }
    ]
@@ -7887,9 +7887,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 65.07,
-   "lead_votes": 116125,
-   "reporting": 92,
+   "margin": 65.17,
+   "lead_votes": 122563,
+   "reporting": 97,
    "top": [
     {
      "name": "Yvette Clarke",
@@ -7915,20 +7915,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 67.34,
-   "lead_votes": 135431,
-   "reporting": 92,
+   "margin": 67.75,
+   "lead_votes": 146888,
+   "reporting": 99,
    "top": [
     {
      "name": "Brad Lander",
      "party": "D",
-     "pct": 83.2,
+     "pct": 83.4,
      "incumbent": false
     },
     {
      "name": "Jennifer Moore",
      "party": "R",
-     "pct": 15.9,
+     "pct": 15.7,
      "incumbent": false
     }
    ]
@@ -7943,20 +7943,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -12.33,
-   "lead_votes": 22349,
-   "reporting": 94,
+   "margin": -11.29,
+   "lead_votes": 21199,
+   "reporting": 98,
    "top": [
     {
      "name": "Nicole Malliotakis",
      "party": "R",
-     "pct": 56.1,
+     "pct": 55.6,
      "incumbent": true
     },
     {
      "name": "Mike DeCillis",
      "party": "D",
-     "pct": 43.8,
+     "pct": 44.3,
      "incumbent": false
     }
    ]
@@ -7971,14 +7971,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 57.18,
-   "lead_votes": 143402,
-   "reporting": 92,
+   "margin": 57.09,
+   "lead_votes": 155220,
+   "reporting": 99,
    "top": [
     {
      "name": "Micah Lasher",
      "party": "D",
-     "pct": 77.2,
+     "pct": 77.1,
      "incumbent": false
     },
     {
@@ -7999,20 +7999,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 76.16,
-   "lead_votes": 122706,
-   "reporting": 92,
+   "margin": 76.26,
+   "lead_votes": 129247,
+   "reporting": 97,
    "top": [
     {
      "name": "Darializa Avila Chevalier",
      "party": "D",
-     "pct": 87.5,
+     "pct": 87.6,
      "incumbent": false
     },
     {
      "name": "Jomo Williams",
      "party": "R",
-     "pct": 11.4,
+     "pct": 11.3,
      "incumbent": false
     }
    ]
@@ -8027,20 +8027,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 56.68,
-   "lead_votes": 77624,
-   "reporting": 94,
+   "margin": 57.07,
+   "lead_votes": 81736,
+   "reporting": 98,
    "top": [
     {
      "name": "Alexandria Ocasio-Cortez",
      "party": "D",
-     "pct": 78.2,
+     "pct": 78.4,
      "incumbent": true
     },
     {
      "name": "Diamant Hysenaj",
      "party": "R",
-     "pct": 21.5,
+     "pct": 21.4,
      "incumbent": false
     }
    ]
@@ -8055,14 +8055,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 66.14,
-   "lead_votes": 80808,
-   "reporting": 94,
+   "margin": 66.13,
+   "lead_votes": 84882,
+   "reporting": 99,
    "top": [
     {
      "name": "Ritchie Torres",
      "party": "D",
-     "pct": 76.8,
+     "pct": 76.7,
      "incumbent": true
     },
     {
@@ -8083,9 +8083,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 51.83,
-   "lead_votes": 120353,
-   "reporting": 98,
+   "margin": 51.94,
+   "lead_votes": 120969,
+   "reporting": 99,
    "top": [
     {
      "name": "George Latimer",
@@ -8391,20 +8391,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 12.22,
-   "lead_votes": 40298,
+   "margin": 12.12,
+   "lead_votes": 40151,
    "reporting": 99,
    "top": [
     {
      "name": "Greg Landsman",
      "party": "D",
-     "pct": 54.8,
+     "pct": 54.7,
      "incumbent": true
     },
     {
      "name": "Eric Conroy",
      "party": "R",
-     "pct": 42.5,
+     "pct": 42.6,
      "incumbent": false
     }
    ]
@@ -8419,8 +8419,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -28.22,
-   "lead_votes": 77851,
+   "margin": -28.16,
+   "lead_votes": 78171,
    "reporting": 99,
    "top": [
     {
@@ -8475,14 +8475,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -33.16,
-   "lead_votes": 102498,
+   "margin": -33.08,
+   "lead_votes": 102499,
    "reporting": 99,
    "top": [
     {
      "name": "Jim Jordan",
      "party": "R",
-     "pct": 64.5,
+     "pct": 64.4,
      "incumbent": true
     },
     {
@@ -8503,8 +8503,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -11.47,
-   "lead_votes": 34839,
+   "margin": -11.48,
+   "lead_votes": 34933,
    "reporting": 99,
    "top": [
     {
@@ -8531,20 +8531,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -20.82,
-   "lead_votes": 56638,
+   "margin": -20.66,
+   "lead_votes": 56631,
    "reporting": 99,
    "top": [
     {
      "name": "Michael Rulli",
      "party": "R",
-     "pct": 60.4,
+     "pct": 60.3,
      "incumbent": true
     },
     {
      "name": "Elizabeth Kirtley",
      "party": "D",
-     "pct": 39.6,
+     "pct": 39.7,
      "incumbent": false
     }
    ]
@@ -8559,20 +8559,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 9.83,
-   "lead_votes": 32350,
-   "reporting": 98,
+   "margin": 9.99,
+   "lead_votes": 33314,
+   "reporting": 100,
    "top": [
     {
      "name": "Brian Poindexter",
      "party": "D",
-     "pct": 54.9,
+     "pct": 55.0,
      "incumbent": false
     },
     {
      "name": "Max Miller",
      "party": "R",
-     "pct": 45.1,
+     "pct": 45.0,
      "incumbent": true
     }
    ]
@@ -8587,20 +8587,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -3.9,
-   "lead_votes": 12757,
+   "margin": -3.75,
+   "lead_votes": 12352,
    "reporting": 99,
    "top": [
     {
      "name": "Warren Davidson",
      "party": "R",
-     "pct": 52.0,
+     "pct": 51.9,
      "incumbent": true
     },
     {
      "name": "Vanessa Enoch",
      "party": "D",
-     "pct": 48.0,
+     "pct": 48.1,
      "incumbent": false
     }
    ]
@@ -8615,9 +8615,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 6.31,
-   "lead_votes": 19458,
-   "reporting": 97,
+   "margin": 6.53,
+   "lead_votes": 20015,
+   "reporting": 100,
    "top": [
     {
      "name": "Marcy Kaptur",
@@ -8628,7 +8628,7 @@
     {
      "name": "Derek Merrin",
      "party": "R",
-     "pct": 46.8,
+     "pct": 46.7,
      "incumbent": false
     }
    ]
@@ -8643,8 +8643,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 2.19,
-   "lead_votes": 6768,
+   "margin": 2.18,
+   "lead_votes": 6754,
    "reporting": 99,
    "top": [
     {
@@ -8671,20 +8671,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 67.06,
-   "lead_votes": 176598,
-   "reporting": 98,
+   "margin": 67.28,
+   "lead_votes": 181616,
+   "reporting": 99,
    "top": [
     {
      "name": "Shontel Brown",
      "party": "D",
-     "pct": 83.5,
+     "pct": 83.6,
      "incumbent": true
     },
     {
      "name": "Mike Kirchner",
      "party": "R",
-     "pct": 16.5,
+     "pct": 16.4,
      "incumbent": false
     }
    ]
@@ -8699,8 +8699,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -18.7,
-   "lead_votes": 60823,
+   "margin": -18.51,
+   "lead_votes": 60780,
    "reporting": 99,
    "top": [
     {
@@ -8727,20 +8727,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 21.56,
-   "lead_votes": 68515,
-   "reporting": 98,
+   "margin": 21.98,
+   "lead_votes": 71172,
+   "reporting": 99,
    "top": [
     {
      "name": "Emilia Sykes",
      "party": "D",
-     "pct": 60.0,
+     "pct": 60.2,
      "incumbent": true
     },
     {
      "name": "Carey Coleman",
      "party": "R",
-     "pct": 38.4,
+     "pct": 38.2,
      "incumbent": false
     }
    ]
@@ -8755,20 +8755,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -9.92,
-   "lead_votes": 32663,
+   "margin": -9.9,
+   "lead_votes": 32680,
    "reporting": 99,
    "top": [
     {
      "name": "Dave Joyce",
      "party": "R",
-     "pct": 55.0,
+     "pct": 54.9,
      "incumbent": true
     },
     {
      "name": "Maria Jukic",
      "party": "D",
-     "pct": 45.0,
+     "pct": 45.1,
      "incumbent": false
     }
    ]
@@ -8783,9 +8783,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 7.3,
-   "lead_votes": 21426,
-   "reporting": 99,
+   "margin": 7.28,
+   "lead_votes": 21395,
+   "reporting": 100,
    "top": [
     {
      "name": "Don Leonard",
@@ -11303,9 +11303,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 2.87,
-   "lead_votes": 11846,
-   "reporting": 99,
+   "margin": 2.93,
+   "lead_votes": 12107,
+   "reporting": 100,
    "top": [
     {
      "name": "Shannon Taylor",
@@ -11331,14 +11331,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 8.91,
-   "lead_votes": 30559,
-   "reporting": 99,
+   "margin": 8.97,
+   "lead_votes": 30803,
+   "reporting": 100,
    "top": [
     {
      "name": "Elaine Luria",
      "party": "D",
-     "pct": 53.2,
+     "pct": 53.3,
      "incumbent": false
     },
     {
@@ -11359,20 +11359,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 48.64,
-   "lead_votes": 121316,
-   "reporting": 98,
+   "margin": 49.27,
+   "lead_votes": 125864,
+   "reporting": 100,
    "top": [
     {
      "name": "Robert Scott",
      "party": "D",
-     "pct": 72.6,
+     "pct": 72.9,
      "incumbent": true
     },
     {
      "name": "Edwin Rivera",
      "party": "R",
-     "pct": 24.0,
+     "pct": 23.6,
      "incumbent": false
     }
    ]
@@ -11387,20 +11387,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 46.61,
-   "lead_votes": 146789,
-   "reporting": 99,
+   "margin": 46.88,
+   "lead_votes": 148815,
+   "reporting": 100,
    "top": [
     {
      "name": "Jennifer McClellan",
      "party": "D",
-     "pct": 72.5,
+     "pct": 72.6,
      "incumbent": true
     },
     {
      "name": "Robert Murray",
      "party": "R",
-     "pct": 25.9,
+     "pct": 25.8,
      "incumbent": false
     }
    ]
@@ -11415,9 +11415,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -1.56,
-   "lead_votes": 5748,
-   "reporting": 99,
+   "margin": -1.55,
+   "lead_votes": 5739,
+   "reporting": 100,
    "top": [
     {
      "name": "John McGuire",
@@ -11443,9 +11443,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -10.25,
-   "lead_votes": 32999,
-   "reporting": 99,
+   "margin": -10.24,
+   "lead_votes": 32985,
+   "reporting": 100,
    "top": [
     {
      "name": "Ben Cline",
@@ -11472,8 +11472,8 @@
    "leader": null,
    "leader_name": null,
    "margin": 22.61,
-   "lead_votes": 73897,
-   "reporting": 99,
+   "lead_votes": 73880,
+   "reporting": 100,
    "top": [
     {
      "name": "Eugene Vindman",
@@ -11499,9 +11499,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 61.65,
-   "lead_votes": 198733,
-   "reporting": 99,
+   "margin": 61.71,
+   "lead_votes": 201269,
+   "reporting": 100,
    "top": [
     {
      "name": "Donald Beyer",
@@ -11527,9 +11527,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -30.84,
-   "lead_votes": 92217,
-   "reporting": 99,
+   "margin": -30.86,
+   "lead_votes": 92341,
+   "reporting": 100,
    "top": [
     {
      "name": "H. Griffith",
@@ -11556,8 +11556,8 @@
    "leader": null,
    "leader_name": null,
    "margin": 25.33,
-   "lead_votes": 85100,
-   "reporting": 99,
+   "lead_votes": 85134,
+   "reporting": 100,
    "top": [
     {
      "name": "Suhas Subramanyam",
@@ -11583,9 +11583,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 50.06,
-   "lead_votes": 170195,
-   "reporting": 99,
+   "margin": 50.27,
+   "lead_votes": 173513,
+   "reporting": 100,
    "top": [
     {
      "name": "James Walkinshaw",
@@ -11596,7 +11596,7 @@
     {
      "name": "Arthur Purves",
      "party": "R",
-     "pct": 24.2,
+     "pct": 24.1,
      "incumbent": false
     }
    ]
@@ -12899,9 +12899,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 5.19,
-   "lead_votes": 241763,
-   "reporting": 99,
+   "margin": 5.34,
+   "lead_votes": 250273,
+   "reporting": 100,
    "top": [
     {
      "name": "Sherrod Brown",
@@ -12912,7 +12912,7 @@
     {
      "name": "Jon Husted",
      "party": "R",
-     "pct": 45.0,
+     "pct": 44.9,
      "incumbent": true
     }
    ]
@@ -13123,20 +13123,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 23.21,
-   "lead_votes": 843905,
-   "reporting": 99,
+   "margin": 23.47,
+   "lead_votes": 857854,
+   "reporting": 100,
    "top": [
     {
      "name": "Mark Warner",
      "party": "D",
-     "pct": 61.5,
+     "pct": 61.6,
      "incumbent": true
     },
     {
      "name": "Bert Mizusawa",
      "party": "R",
-     "pct": 38.3,
+     "pct": 38.1,
      "incumbent": false
     }
    ]
@@ -13208,5 +13208,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-05T20:07+00:00"
+ "updated": "2026-12-08T04:07+00:00"
 }

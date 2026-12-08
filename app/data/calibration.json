@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:07+00:00",
+ "updated": "2026-12-08T04:07+00:00",
  "frozen": "2026-11-02T21:02+00:00",
  "views": {
   "all|leaders": {
@@ -663,8 +663,8 @@
      "p": 0.152,
      "won": 1,
      "status": "called",
-     "margin": 2.19,
-     "lead_votes": 6768,
+     "margin": 2.18,
+     "lead_votes": 6754,
      "reporting": 99,
      "top": [
       {
@@ -1647,8 +1647,8 @@
      "p": 0.152,
      "won": 1,
      "status": "called",
-     "margin": 2.19,
-     "lead_votes": 6768,
+     "margin": 2.18,
+     "lead_votes": 6754,
      "reporting": 99,
      "top": [
       {
@@ -2531,9 +2531,9 @@
      "p": 0.788,
      "won": 1,
      "status": "called",
-     "margin": 5.19,
-     "lead_votes": 241763,
-     "reporting": 99,
+     "margin": 5.34,
+     "lead_votes": 250273,
+     "reporting": 100,
      "top": [
       {
        "name": "Sherrod Brown",
@@ -2544,7 +2544,7 @@
       {
        "name": "Jon Husted",
        "party": "R",
-       "pct": 45.0,
+       "pct": 44.9,
        "incumbent": true
       }
      ]
@@ -3587,8 +3587,8 @@
      "p": 0.152,
      "won": 1,
      "status": "called",
-     "margin": 2.19,
-     "lead_votes": 6768,
+     "margin": 2.18,
+     "lead_votes": 6754,
      "reporting": 99,
      "top": [
       {
@@ -4571,8 +4571,8 @@
      "p": 0.152,
      "won": 1,
      "status": "called",
-     "margin": 2.19,
-     "lead_votes": 6768,
+     "margin": 2.18,
+     "lead_votes": 6754,
      "reporting": 99,
      "top": [
       {
@@ -5455,9 +5455,9 @@
      "p": 0.788,
      "won": 1,
      "status": "called",
-     "margin": 5.19,
-     "lead_votes": 241763,
-     "reporting": 99,
+     "margin": 5.34,
+     "lead_votes": 250273,
+     "reporting": 100,
      "top": [
       {
        "name": "Sherrod Brown",
@@ -5468,7 +5468,7 @@
       {
        "name": "Jon Husted",
        "party": "R",
-       "pct": 45.0,
+       "pct": 44.9,
        "incumbent": true
       }
      ]
@@ -6075,23 +6075,23 @@
     "p": 0.8405,
     "status": "called",
     "side": "D",
-    "margin": 9.83,
+    "margin": 9.99,
     "called_by": [
      "CNN",
      "NYT"
     ],
-    "reporting": 98,
+    "reporting": 100,
     "top": [
      {
       "name": "Brian Poindexter",
       "party": "D",
-      "pct": 54.9,
+      "pct": 55.0,
       "incumbent": false
      },
      {
       "name": "Max Miller",
       "party": "R",
-      "pct": 45.1,
+      "pct": 45.0,
       "incumbent": true
      }
     ],
@@ -6157,9 +6157,9 @@
  },
  "environment": 8.23,
  "national": {
-  "dem": 67079807,
-  "rep": 50237609,
-  "total": 118930653,
+  "dem": 67212464,
+  "rep": 50271714,
+  "total": 119062707,
   "share_counted": 99,
   "margin": 14.2
  },
