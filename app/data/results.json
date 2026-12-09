@@ -30,8 +30,8 @@
   "not_called": 0
  },
  "national": {
-  "dem": 67212510,
-  "rep": 50271881,
+  "dem": 67212593,
+  "rep": 50271940,
   "total": 119062707,
   "share_counted": 99,
   "margin": 14.2
@@ -7188,7 +7188,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 27.75,
-   "lead_votes": 77873,
+   "lead_votes": 77878,
    "reporting": 99,
    "top": [
     {
@@ -7216,7 +7216,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -17.79,
-   "lead_votes": 47804,
+   "lead_votes": 47801,
    "reporting": 99,
    "top": [
     {
@@ -7272,7 +7272,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 39.31,
-   "lead_votes": 85843,
+   "lead_votes": 85859,
    "reporting": 99,
    "top": [
     {
@@ -7329,7 +7329,7 @@
    "leader_name": null,
    "margin": null,
    "lead_votes": 107005,
-   "reporting": 98,
+   "reporting": 99,
    "top": [
     {
      "name": "Rob Menendez",
@@ -10605,7 +10605,7 @@
    "leader_name": null,
    "margin": 72.08,
    "lead_votes": 161815,
-   "reporting": 98,
+   "reporting": 99,
    "top": [
     {
      "name": "Christian Menefee",
@@ -12844,7 +12844,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 27.92,
-   "lead_votes": 834883,
+   "lead_votes": 834905,
    "reporting": 99,
    "top": [
     {
@@ -13208,5 +13208,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-09T03:29+00:00"
+ "updated": "2026-12-09T20:18+00:00"
 }
