@@ -31,7 +31,7 @@
  },
  "national": {
   "dem": 67212510,
-  "rep": 50271880,
+  "rep": 50271881,
   "total": 119062707,
   "share_counted": 99,
   "margin": 14.2
@@ -4814,7 +4814,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -13.36,
-   "lead_votes": 33910,
+   "lead_votes": 33911,
    "reporting": 99,
    "top": [
     {
@@ -5089,7 +5089,7 @@
    "leader_name": null,
    "margin": null,
    "lead_votes": 228936,
-   "reporting": 0,
+   "reporting": 100,
    "top": [
     {
      "name": "James McGovern",
@@ -5173,7 +5173,7 @@
    "leader_name": null,
    "margin": null,
    "lead_votes": 228459,
-   "reporting": 0,
+   "reporting": 100,
    "top": [
     {
      "name": "Katherine Clark",
@@ -5229,7 +5229,7 @@
    "leader_name": null,
    "margin": null,
    "lead_votes": 180604,
-   "reporting": 0,
+   "reporting": 100,
    "top": [
     {
      "name": "Ayanna Pressley",
@@ -9288,7 +9288,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 12.58,
-   "lead_votes": 37240,
+   "lead_votes": 37235,
    "reporting": 99,
    "top": [
     {
@@ -11949,7 +11949,7 @@
    "leader_name": null,
    "margin": null,
    "lead_votes": 309458,
-   "reporting": 0,
+   "reporting": 100,
    "top": [
     {
      "name": "Mark Pocan",
@@ -12536,7 +12536,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -12.09,
-   "lead_votes": 172512,
+   "lead_votes": 172513,
    "reporting": 99,
    "top": [
     {
@@ -13208,5 +13208,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-08T17:55+00:00"
+ "updated": "2026-12-09T03:29+00:00"
 }
