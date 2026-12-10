@@ -30,8 +30,8 @@
   "not_called": 0
  },
  "national": {
-  "dem": 67212593,
-  "rep": 50271940,
+  "dem": 67234755,
+  "rep": 50286533,
   "total": 119062707,
   "share_counted": 99,
   "margin": 14.2
@@ -4813,9 +4813,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -13.36,
+   "margin": -13.35,
    "lead_votes": 33911,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Ed Gallrein",
@@ -4826,7 +4826,7 @@
     {
      "name": "Melissa Strange",
      "party": "D",
-     "pct": 40.9,
+     "pct": 40.8,
      "incumbent": false
     }
    ]
@@ -4843,7 +4843,7 @@
    "leader_name": null,
    "margin": -45.81,
    "lead_votes": 90003,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Hal Rogers",
@@ -4854,7 +4854,7 @@
     {
      "name": "Ned Pillersdorf",
      "party": "D",
-     "pct": 25.4,
+     "pct": 25.3,
      "incumbent": false
     }
    ]
@@ -4869,9 +4869,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 9.4,
+   "margin": 9.39,
    "lead_votes": 24747,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Zach Dembo",
@@ -5968,7 +5968,7 @@
     {
      "name": "Brad Finstad",
      "party": "R",
-     "pct": 50.0,
+     "pct": 49.9,
      "incumbent": true
     }
    ]
@@ -5984,7 +5984,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 14.29,
-   "lead_votes": 53618,
+   "lead_votes": 53636,
    "reporting": 99,
    "top": [
     {
@@ -6012,7 +6012,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 28.19,
-   "lead_votes": 106574,
+   "lead_votes": 106576,
    "reporting": 99,
    "top": [
     {
@@ -6040,7 +6040,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 46.29,
-   "lead_votes": 155632,
+   "lead_votes": 155633,
    "reporting": 99,
    "top": [
     {
@@ -6067,8 +6067,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 60.24,
-   "lead_votes": 206937,
+   "margin": 60.27,
+   "lead_votes": 207649,
    "reporting": 99,
    "top": [
     {
@@ -6096,7 +6096,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -11.57,
-   "lead_votes": 42493,
+   "lead_votes": 42489,
    "reporting": 99,
    "top": [
     {
@@ -6123,8 +6123,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -29.88,
-   "lead_votes": 98850,
+   "margin": -29.87,
+   "lead_votes": 98822,
    "reporting": 99,
    "top": [
     {
@@ -6152,7 +6152,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -6.19,
-   "lead_votes": 22242,
+   "lead_votes": 22239,
    "reporting": 99,
    "top": [
     {
@@ -10127,8 +10127,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -38.09,
-   "lead_votes": 100389,
+   "margin": -38.05,
+   "lead_votes": 100502,
    "reporting": 99,
    "top": [
     {
@@ -10155,8 +10155,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -1.97,
-   "lead_votes": 5581,
+   "margin": -1.91,
+   "lead_votes": 5422,
    "reporting": 99,
    "top": [
     {
@@ -10183,8 +10183,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -5.48,
-   "lead_votes": 17576,
+   "margin": -5.32,
+   "lead_votes": 17175,
    "reporting": 99,
    "top": [
     {
@@ -10211,20 +10211,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -12.09,
-   "lead_votes": 37028,
+   "margin": -11.89,
+   "lead_votes": 36638,
    "reporting": 99,
    "top": [
     {
      "name": "Pat Fallon",
      "party": "R",
-     "pct": 56.0,
+     "pct": 55.9,
      "incumbent": true
     },
     {
      "name": "Jason Pearce",
      "party": "D",
-     "pct": 44.0,
+     "pct": 44.1,
      "incumbent": false
     }
    ]
@@ -10240,7 +10240,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -2.93,
-   "lead_votes": 7423,
+   "lead_votes": 7444,
    "reporting": 99,
    "top": [
     {
@@ -10267,8 +10267,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -4.33,
-   "lead_votes": 11620,
+   "margin": -4.32,
+   "lead_votes": 11627,
    "reporting": 99,
    "top": [
     {
@@ -10295,14 +10295,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 43.3,
-   "lead_votes": 98067,
+   "margin": 43.33,
+   "lead_votes": 98526,
    "reporting": 99,
    "top": [
     {
      "name": "Lizzie Pannill Fletcher",
      "party": "D",
-     "pct": 70.8,
+     "pct": 70.9,
      "incumbent": true
     },
     {
@@ -10323,8 +10323,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -6.42,
-   "lead_votes": 17106,
+   "margin": -6.35,
+   "lead_votes": 16960,
    "reporting": 99,
    "top": [
     {
@@ -10352,7 +10352,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 15.1,
-   "lead_votes": 25739,
+   "lead_votes": 25794,
    "reporting": 99,
    "top": [
     {
@@ -10379,20 +10379,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -7.52,
-   "lead_votes": 22593,
+   "margin": -7.41,
+   "lead_votes": 22319,
    "reporting": 99,
    "top": [
     {
      "name": "Chris Gober",
      "party": "R",
-     "pct": 53.8,
+     "pct": 53.7,
      "incumbent": false
     },
     {
      "name": "Caitlin Rourk",
      "party": "D",
-     "pct": 46.2,
+     "pct": 46.3,
      "incumbent": false
     }
    ]
@@ -10407,8 +10407,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -19.0,
-   "lead_votes": 44274,
+   "margin": -18.94,
+   "lead_votes": 44315,
    "reporting": 99,
    "top": [
     {
@@ -10435,8 +10435,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -6.25,
-   "lead_votes": 16982,
+   "margin": -6.2,
+   "lead_votes": 16886,
    "reporting": 99,
    "top": [
     {
@@ -10463,8 +10463,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -30.45,
-   "lead_votes": 73853,
+   "margin": -30.44,
+   "lead_votes": 73923,
    "reporting": 99,
    "top": [
     {
@@ -10491,8 +10491,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -8.03,
-   "lead_votes": 22685,
+   "margin": -7.98,
+   "lead_votes": 22592,
    "reporting": 99,
    "top": [
     {
@@ -10519,8 +10519,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 24.64,
-   "lead_votes": 49899,
+   "margin": 24.65,
+   "lead_votes": 50036,
    "reporting": 99,
    "top": [
     {
@@ -10547,8 +10547,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 41.6,
-   "lead_votes": 81993,
+   "margin": 41.63,
+   "lead_votes": 82284,
    "reporting": 99,
    "top": [
     {
@@ -10575,8 +10575,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -7.11,
-   "lead_votes": 19043,
+   "margin": -7.16,
+   "lead_votes": 19268,
    "reporting": 99,
    "top": [
     {
@@ -10604,7 +10604,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 72.08,
-   "lead_votes": 161815,
+   "lead_votes": 162330,
    "reporting": 99,
    "top": [
     {
@@ -10631,20 +10631,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -38.96,
-   "lead_votes": 86405,
+   "margin": -38.88,
+   "lead_votes": 86487,
    "reporting": 99,
    "top": [
     {
      "name": "Tom Sell",
      "party": "R",
-     "pct": 69.5,
+     "pct": 69.4,
      "incumbent": false
     },
     {
      "name": "Kyle Rable",
      "party": "D",
-     "pct": 30.5,
+     "pct": 30.6,
      "incumbent": false
     }
    ]
@@ -10659,8 +10659,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 55.22,
-   "lead_votes": 106300,
+   "margin": 55.25,
+   "lead_votes": 107627,
    "reporting": 99,
    "top": [
     {
@@ -10687,8 +10687,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -9.05,
-   "lead_votes": 32275,
+   "margin": -9.03,
+   "lead_votes": 32516,
    "reporting": 99,
    "top": [
     {
@@ -10715,8 +10715,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -3.64,
-   "lead_votes": 10555,
+   "margin": -3.59,
+   "lead_votes": 10425,
    "reporting": 99,
    "top": [
     {
@@ -10743,20 +10743,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 8.18,
-   "lead_votes": 22294,
+   "margin": 8.26,
+   "lead_votes": 22690,
    "reporting": 99,
    "top": [
     {
      "name": "Katy Padilla Stout",
      "party": "D",
-     "pct": 52.1,
+     "pct": 52.2,
      "incumbent": false
     },
     {
      "name": "Brandon Herrera",
      "party": "R",
-     "pct": 44.0,
+     "pct": 43.9,
      "incumbent": false
     }
    ]
@@ -10771,8 +10771,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -6.86,
-   "lead_votes": 22054,
+   "margin": -6.79,
+   "lead_votes": 21886,
    "reporting": 99,
    "top": [
     {
@@ -10799,8 +10799,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -7.48,
-   "lead_votes": 19867,
+   "margin": -7.46,
+   "lead_votes": 19854,
    "reporting": 99,
    "top": [
     {
@@ -10827,8 +10827,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -10.33,
-   "lead_votes": 34684,
+   "margin": -10.3,
+   "lead_votes": 34644,
    "reporting": 99,
    "top": [
     {
@@ -10855,14 +10855,14 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -2.32,
-   "lead_votes": 6543,
-   "reporting": 99,
+   "margin": -2.3,
+   "lead_votes": 6523,
+   "reporting": 100,
    "top": [
     {
      "name": "Michael Cloud",
      "party": "R",
-     "pct": 51.2,
+     "pct": 51.1,
      "incumbent": true
     },
     {
@@ -10884,7 +10884,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 36.13,
-   "lead_votes": 62250,
+   "lead_votes": 62433,
    "reporting": 99,
    "top": [
     {
@@ -10912,7 +10912,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 59.88,
-   "lead_votes": 100370,
+   "lead_votes": 100579,
    "reporting": 99,
    "top": [
     {
@@ -10939,8 +10939,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 65.29,
-   "lead_votes": 147624,
+   "margin": 65.28,
+   "lead_votes": 147813,
    "reporting": 99,
    "top": [
     {
@@ -10967,8 +10967,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -8.94,
-   "lead_votes": 27278,
+   "margin": -8.9,
+   "lead_votes": 27244,
    "reporting": 99,
    "top": [
     {
@@ -10980,7 +10980,7 @@
     {
      "name": "Justin Early",
      "party": "D",
-     "pct": 44.8,
+     "pct": 44.9,
      "incumbent": false
     }
    ]
@@ -10995,20 +10995,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -2.91,
-   "lead_votes": 8085,
+   "margin": -2.88,
+   "lead_votes": 7999,
    "reporting": 99,
    "top": [
     {
      "name": "Jace Yarbrough",
      "party": "R",
-     "pct": 51.5,
+     "pct": 51.4,
      "incumbent": false
     },
     {
      "name": "Dan Barrios",
      "party": "D",
-     "pct": 48.5,
+     "pct": 48.6,
      "incumbent": false
     }
    ]
@@ -11024,8 +11024,8 @@
    "leader": null,
    "leader_name": null,
    "margin": 57.14,
-   "lead_votes": 109734,
-   "reporting": 99,
+   "lead_votes": 109906,
+   "reporting": 100,
    "top": [
     {
      "name": "Colin Allred",
@@ -11051,8 +11051,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 15.84,
-   "lead_votes": 32095,
+   "margin": 15.85,
+   "lead_votes": 32230,
    "reporting": 99,
    "top": [
     {
@@ -11079,20 +11079,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 10.85,
-   "lead_votes": 27410,
+   "margin": 10.98,
+   "lead_votes": 27975,
    "reporting": 99,
    "top": [
     {
      "name": "Johnny Garcia",
      "party": "D",
-     "pct": 55.4,
+     "pct": 55.5,
      "incumbent": false
     },
     {
      "name": "Carlos De La Cruz",
      "party": "R",
-     "pct": 44.6,
+     "pct": 44.5,
      "incumbent": false
     }
    ]
@@ -11107,20 +11107,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -7.11,
-   "lead_votes": 18327,
+   "margin": -7.07,
+   "lead_votes": 18262,
    "reporting": 99,
    "top": [
     {
      "name": "Brian Babin",
      "party": "R",
-     "pct": 53.6,
+     "pct": 53.5,
      "incumbent": true
     },
     {
      "name": "Rhonda Hart",
      "party": "D",
-     "pct": 46.4,
+     "pct": 46.5,
      "incumbent": false
     }
    ]
@@ -11135,8 +11135,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 67.5,
-   "lead_votes": 205488,
+   "margin": 67.52,
+   "lead_votes": 206234,
    "reporting": 99,
    "top": [
     {
@@ -11163,8 +11163,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": -4.22,
-   "lead_votes": 12864,
+   "margin": -4.17,
+   "lead_votes": 12757,
    "reporting": 99,
    "top": [
     {
@@ -12675,8 +12675,8 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 10.15,
-   "lead_votes": 287404,
+   "margin": 10.17,
+   "lead_votes": 288243,
    "reporting": 99,
    "top": [
     {
@@ -12688,7 +12688,7 @@
     {
      "name": "Michele Tafoya",
      "party": "R",
-     "pct": 43.6,
+     "pct": 43.5,
      "incumbent": false
     }
    ]
@@ -13095,9 +13095,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 12.1,
-   "lead_votes": 1196376,
-   "reporting": 99,
+   "margin": 12.14,
+   "lead_votes": 1205314,
+   "reporting": 100,
    "top": [
     {
      "name": "James Talarico",
@@ -13108,7 +13108,7 @@
     {
      "name": "Ken Paxton",
      "party": "R",
-     "pct": 43.0,
+     "pct": 42.9,
      "incumbent": false
     }
    ]
@@ -13208,5 +13208,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-09T20:18+00:00"
+ "updated": "2026-12-10T09:16+00:00"
 }

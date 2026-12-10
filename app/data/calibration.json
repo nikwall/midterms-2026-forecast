@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:18+00:00",
+ "updated": "2026-12-10T09:16+00:00",
  "frozen": "2026-11-02T21:02+00:00",
  "views": {
   "all|leaders": {
@@ -526,7 +526,7 @@
      "won": 1,
      "status": "called",
      "margin": 15.1,
-     "lead_votes": 25739,
+     "lead_votes": 25794,
      "reporting": 99,
      "top": [
       {
@@ -1533,7 +1533,7 @@
      "won": 1,
      "status": "called",
      "margin": 15.1,
-     "lead_votes": 25739,
+     "lead_votes": 25794,
      "reporting": 99,
      "top": [
       {
@@ -2508,9 +2508,9 @@
      "p": 0.766,
      "won": 1,
      "status": "called",
-     "margin": 12.1,
-     "lead_votes": 1196376,
-     "reporting": 99,
+     "margin": 12.14,
+     "lead_votes": 1205314,
+     "reporting": 100,
      "top": [
       {
        "name": "James Talarico",
@@ -2521,7 +2521,7 @@
       {
        "name": "Ken Paxton",
        "party": "R",
-       "pct": 43.0,
+       "pct": 42.9,
        "incumbent": false
       }
      ]
@@ -2623,8 +2623,8 @@
      "p": 0.92,
      "won": 1,
      "status": "called",
-     "margin": 10.15,
-     "lead_votes": 287404,
+     "margin": 10.17,
+     "lead_votes": 288243,
      "reporting": 99,
      "top": [
       {
@@ -2636,7 +2636,7 @@
       {
        "name": "Michele Tafoya",
        "party": "R",
-       "pct": 43.6,
+       "pct": 43.5,
        "incumbent": false
       }
      ]
@@ -3450,7 +3450,7 @@
      "won": 1,
      "status": "called",
      "margin": 15.1,
-     "lead_votes": 25739,
+     "lead_votes": 25794,
      "reporting": 99,
      "top": [
       {
@@ -4457,7 +4457,7 @@
      "won": 1,
      "status": "called",
      "margin": 15.1,
-     "lead_votes": 25739,
+     "lead_votes": 25794,
      "reporting": 99,
      "top": [
       {
@@ -5432,9 +5432,9 @@
      "p": 0.766,
      "won": 1,
      "status": "called",
-     "margin": 12.1,
-     "lead_votes": 1196376,
-     "reporting": 99,
+     "margin": 12.14,
+     "lead_votes": 1205314,
+     "reporting": 100,
      "top": [
       {
        "name": "James Talarico",
@@ -5445,7 +5445,7 @@
       {
        "name": "Ken Paxton",
        "party": "R",
-       "pct": 43.0,
+       "pct": 42.9,
        "incumbent": false
       }
      ]
@@ -5547,8 +5547,8 @@
      "p": 0.92,
      "won": 1,
      "status": "called",
-     "margin": 10.15,
-     "lead_votes": 287404,
+     "margin": 10.17,
+     "lead_votes": 288243,
      "reporting": 99,
      "top": [
       {
@@ -5560,7 +5560,7 @@
       {
        "name": "Michele Tafoya",
        "party": "R",
-       "pct": 43.6,
+       "pct": 43.5,
        "incumbent": false
       }
      ]
@@ -6157,8 +6157,8 @@
  },
  "environment": 8.23,
  "national": {
-  "dem": 67212593,
-  "rep": 50271940,
+  "dem": 67234755,
+  "rep": 50286533,
   "total": 119062707,
   "share_counted": 99,
   "margin": 14.2
