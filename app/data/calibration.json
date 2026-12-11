@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:16+00:00",
+ "updated": "2026-12-11T05:35+00:00",
  "frozen": "2026-11-02T21:02+00:00",
  "views": {
   "all|leaders": {
@@ -409,8 +409,8 @@
      "division": "Middle Atlantic",
      "region": "Northeast",
      "n": 9,
-     "miss": 4.7,
-     "se": 0.8
+     "miss": 4.9,
+     "se": 0.7
     },
     {
      "division": "East North Central",
@@ -448,7 +448,7 @@
      "se": 1.1
     }
    ],
-   "mean_miss": 4.5,
+   "mean_miss": 4.6,
    "n_miss": 88,
    "surprises": [
     {
@@ -1416,8 +1416,8 @@
      "division": "Middle Atlantic",
      "region": "Northeast",
      "n": 9,
-     "miss": 4.7,
-     "se": 0.8
+     "miss": 4.9,
+     "se": 0.7
     },
     {
      "division": "East North Central",
@@ -3333,8 +3333,8 @@
      "division": "Middle Atlantic",
      "region": "Northeast",
      "n": 9,
-     "miss": 4.7,
-     "se": 0.8
+     "miss": 4.9,
+     "se": 0.7
     },
     {
      "division": "East North Central",
@@ -3372,7 +3372,7 @@
      "se": 1.1
     }
    ],
-   "mean_miss": 4.5,
+   "mean_miss": 4.6,
    "n_miss": 88,
    "surprises": [
     {
@@ -4340,8 +4340,8 @@
      "division": "Middle Atlantic",
      "region": "Northeast",
      "n": 9,
-     "miss": 4.7,
-     "se": 0.8
+     "miss": 4.9,
+     "se": 0.7
     },
     {
      "division": "East North Central",
@@ -6129,12 +6129,12 @@
     "p": 0.6212,
     "status": "called",
     "side": "D",
-    "margin": 6.15,
+    "margin": 6.17,
     "called_by": [
      "CNN",
      "NYT"
     ],
-    "reporting": 99,
+    "reporting": 100,
     "top": [
      {
       "name": "Cait Conley",
@@ -6157,11 +6157,11 @@
  },
  "environment": 8.23,
  "national": {
-  "dem": 67234755,
-  "rep": 50286533,
+  "dem": 67323347,
+  "rep": 50334545,
   "total": 119062707,
   "share_counted": 99,
-  "margin": 14.2
+  "margin": 14.3
  },
  "senate": {
   "p_control": 0.7754,
