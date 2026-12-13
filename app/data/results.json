@@ -2,7 +2,7 @@
  "house": {
   "called": {
    "D": 260,
-   "R": 173,
+   "R": 175,
    "O": 0
   },
   "leading": {
@@ -10,9 +10,9 @@
    "R": 0,
    "O": 0
   },
-  "runoff": 2,
+  "runoff": 0,
   "disputed": 0,
-  "not_called": 2
+  "not_called": 0
  },
  "senate": {
   "called": {
@@ -5000,10 +5000,12 @@
    ]
   },
   "H-LA-05": {
-   "status": "runoff",
-   "winner": null,
-   "winner_name": null,
-   "called_by": [],
+   "status": "called",
+   "winner": "R",
+   "winner_name": "Gabe Firment",
+   "called_by": [
+    "NYT"
+   ],
    "leader": null,
    "leader_name": null,
    "margin": 0.73,
@@ -5025,10 +5027,12 @@
    ]
   },
   "H-LA-06": {
-   "status": "runoff",
-   "winner": null,
-   "winner_name": null,
-   "called_by": [],
+   "status": "called",
+   "winner": "R",
+   "winner_name": "Blake Miguez",
+   "called_by": [
+    "NYT"
+   ],
    "leader": null,
    "leader_name": null,
    "margin": 0.24,
@@ -13208,5 +13212,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-11T23:04+00:00"
+ "updated": "2026-12-13T05:52+00:00"
 }
