@@ -7079,20 +7079,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 14.09,
+   "margin": 14.07,
    "lead_votes": 44648,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Stefany Shaheen",
      "party": "D",
-     "pct": 57.0,
+     "pct": 56.9,
      "incumbent": false
     },
     {
      "name": "Anthony DiLorenzo",
      "party": "R",
-     "pct": 43.0,
+     "pct": 42.9,
      "incumbent": false
     }
    ]
@@ -7107,9 +7107,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 20.02,
+   "margin": 20.0,
    "lead_votes": 63255,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Maggie Goodlander",
@@ -12819,9 +12819,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 13.77,
+   "margin": 13.75,
    "lead_votes": 87743,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Chris Pappas",
@@ -12832,7 +12832,7 @@
     {
      "name": "John Sununu",
      "party": "R",
-     "pct": 42.2,
+     "pct": 42.1,
      "incumbent": false
     }
    ]
@@ -13212,5 +13212,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-13T05:52+00:00"
+ "updated": "2026-12-17T19:36+00:00"
 }
