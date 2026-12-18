@@ -255,20 +255,20 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 38.8,
-   "lead_votes": 97738,
-   "reporting": 99,
+   "margin": 39.01,
+   "lead_votes": 97162,
+   "reporting": 100,
    "top": [
     {
      "name": "Terri Sewell",
      "party": "D",
-     "pct": 69.4,
+     "pct": 69.5,
      "incumbent": true
     },
     {
      "name": "Ammie Akin",
      "party": "R",
-     "pct": 30.6,
+     "pct": 30.5,
      "incumbent": false
     }
    ]
@@ -565,7 +565,7 @@
    "leader_name": null,
    "margin": 43.94,
    "lead_votes": 90465,
-   "reporting": 100,
+   "reporting": 99,
    "top": [
     {
      "name": "Adelita Grijalva",
@@ -12289,7 +12289,7 @@
    "leader_name": null,
    "margin": -11.75,
    "lead_votes": 104387,
-   "reporting": 100,
+   "reporting": 99,
    "top": [
     {
      "name": "Tom Cotton",
@@ -13212,5 +13212,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-17T19:36+00:00"
+ "updated": "2026-12-18T17:31+00:00"
 }
