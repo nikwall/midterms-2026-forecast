@@ -30,8 +30,8 @@
   "not_called": 0
  },
  "national": {
-  "dem": 67323349,
-  "rep": 50334545,
+  "dem": 67323360,
+  "rep": 50334552,
   "total": 119062707,
   "share_counted": 99,
   "margin": 14.3
@@ -6576,7 +6576,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 3.44,
-   "lead_votes": 10804,
+   "lead_votes": 10800,
    "reporting": 99,
    "top": [
     {
@@ -6603,9 +6603,9 @@
    ],
    "leader": null,
    "leader_name": null,
-   "margin": 51.67,
+   "margin": 51.63,
    "lead_votes": 169470,
-   "reporting": 99,
+   "reporting": 100,
    "top": [
     {
      "name": "Deborah Ross",
@@ -6616,7 +6616,7 @@
     {
      "name": "Eugene Douglass",
      "party": "R",
-     "pct": 23.5,
+     "pct": 23.4,
      "incumbent": false
     }
    ]
@@ -6744,7 +6744,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -0.72,
-   "lead_votes": 2311,
+   "lead_votes": 2310,
    "reporting": 99,
    "top": [
     {
@@ -6772,7 +6772,7 @@
    "leader": null,
    "leader_name": null,
    "margin": -1.71,
-   "lead_votes": 5026,
+   "lead_votes": 5016,
    "reporting": 99,
    "top": [
     {
@@ -6800,7 +6800,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 2.3,
-   "lead_votes": 6260,
+   "lead_votes": 6258,
    "reporting": 99,
    "top": [
     {
@@ -6912,7 +6912,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 2.51,
-   "lead_votes": 7996,
+   "lead_votes": 7995,
    "reporting": 99,
    "top": [
     {
@@ -12764,7 +12764,7 @@
    "leader": null,
    "leader_name": null,
    "margin": 19.7,
-   "lead_votes": 831778,
+   "lead_votes": 831782,
    "reporting": 99,
    "top": [
     {
@@ -13212,5 +13212,5 @@
    "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
   }
  ],
- "updated": "2026-12-18T21:43+00:00"
+ "updated": "2026-12-23T01:09+00:00"
 }

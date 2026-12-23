@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:43+00:00",
+ "updated": "2026-12-23T01:09+00:00",
  "frozen": "2026-11-02T21:02+00:00",
  "views": {
   "all|leaders": {
@@ -687,7 +687,7 @@
      "won": 1,
      "status": "called",
      "margin": 2.3,
-     "lead_votes": 6260,
+     "lead_votes": 6258,
      "reporting": 99,
      "top": [
       {
@@ -710,7 +710,7 @@
      "won": 1,
      "status": "called",
      "margin": 2.51,
-     "lead_votes": 7996,
+     "lead_votes": 7995,
      "reporting": 99,
      "top": [
       {
@@ -1671,7 +1671,7 @@
      "won": 1,
      "status": "called",
      "margin": 2.3,
-     "lead_votes": 6260,
+     "lead_votes": 6258,
      "reporting": 99,
      "top": [
       {
@@ -1694,7 +1694,7 @@
      "won": 1,
      "status": "called",
      "margin": 2.51,
-     "lead_votes": 7996,
+     "lead_votes": 7995,
      "reporting": 99,
      "top": [
       {
@@ -3611,7 +3611,7 @@
      "won": 1,
      "status": "called",
      "margin": 2.3,
-     "lead_votes": 6260,
+     "lead_votes": 6258,
      "reporting": 99,
      "top": [
       {
@@ -3634,7 +3634,7 @@
      "won": 1,
      "status": "called",
      "margin": 2.51,
-     "lead_votes": 7996,
+     "lead_votes": 7995,
      "reporting": 99,
      "top": [
       {
@@ -4595,7 +4595,7 @@
      "won": 1,
      "status": "called",
      "margin": 2.3,
-     "lead_votes": 6260,
+     "lead_votes": 6258,
      "reporting": 99,
      "top": [
       {
@@ -4618,7 +4618,7 @@
      "won": 1,
      "status": "called",
      "margin": 2.51,
-     "lead_votes": 7996,
+     "lead_votes": 7995,
      "reporting": 99,
      "top": [
       {
@@ -6157,8 +6157,8 @@
  },
  "environment": 8.23,
  "national": {
-  "dem": 67323349,
-  "rep": 50334545,
+  "dem": 67323360,
+  "rep": 50334552,
   "total": 119062707,
   "share_counted": 99,
   "margin": 14.3
